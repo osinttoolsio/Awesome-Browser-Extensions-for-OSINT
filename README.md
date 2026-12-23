@@ -11,13 +11,13 @@ Best OSINT Tools Directory - [osinttools.io](https://osinttools.io)
 
 OSINT browser extensions, with store links and reviews - [osinttools.io/tools/browser-extensions](https://osinttools.io/tools/browser-extensions/)
 
-Free OSINT eBook's and Guides - [osintambition.org](https://osintambition.org)
+Free OSINT Guides - [osintblogs.com](https://osintblogs.com)
 
 Open-source OSINT and attack-surface scanner - [spiderfootplus.com](https://spiderfootplus.com)
 
 ## Authors
 
-- [@osintambition](https://twitter.com/osintambition)
+- [OSINTTools](https://osinttools.io) by [OSINTverse](https://osintverse.com)
   
 - [@dheerajydv19](https://www.twitter.com/dheerajydv19)
 
@@ -243,15 +243,15 @@ The process of installation is almost the same.
 
 You can contact us any time on any of our social media platforms for any kind of suggestions and Contributions.
 
-Official Mail - osintambition@gmail.com
+Official Mail - hi@osinttools.io
 
 Blog - [https://osintblogs.com](https://osintblogs.com) — free OSINT guides and investigation tutorials
 
-GitHub - [https://github.com/osintambition](https://github.com/osintambition)
+GitHub - [https://github.com/osinttoolsio](https://github.com/osinttoolsio)
 
-Twitter - [https://twitter.com/osintambition](https://twitter.com/osintambition)
+X - [https://x.com/osintversehq](https://x.com/osintversehq)
 
-Telegram - [https://t.me/osintambition](https://t.me/osintambition)
+Reddit - [https://www.reddit.com/r/OSINTVerse/](https://www.reddit.com/r/OSINTVerse/)
 
 
 Developed with ❤️ in India 🇮🇳 
