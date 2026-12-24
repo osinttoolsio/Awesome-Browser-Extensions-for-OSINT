@@ -114,6 +114,7 @@ https://www.youtube.com/watch?v=ekXS3y_s8k8
 |[NoScript](https://chrome.google.com/webstore/detail/noscript/doojmbjmlfjjnbmnoijecmcbfeoakpjm/%7D)|| Allows you to run JavaScript, Flash, Java and other executable content only from trusted domains of your choice.|
 |[HTTPS Everywhere](https://chrome.google.com/webstore/detail/https-everywhere/gcbommkclmclpchllfjekcdonpmejbdp)|| Encrypts your communication with many major websites, making your web surfing more secure.| 
 |[Vytal](https://chrome.google.com/webstore/detail/vytal/ncbknoohfjmcfneopnfkapmkblaenokb)|| Extension that changes your location to match your VPN.| 
+|[VPN Leak Guard](https://chromewebstore.google.com/detail/vpn-leak-guard/dlpikagegmmcphbaalmcedldgpnononn)|| Checks that your real IP does not leak behind a VPN before an investigation: WebRTC leak test and blocker, DNS leak test, IP check, alerts when the VPN drops.| 
 |[Vulners Web Scanner](https://chrome.google.com/webstore/detail/vulners-web-scanner/dgdelbjijbkahooafjfnonijppnffhmd)|| Vulnerability scanner based on the vulners.com vulnerability database. | 
 |[User-Agent Switcher and Manager](https://chrome.google.com/webstore/detail/user-agent-switcher-and-m/bhchdcejhohfmigjafbampogmaanbfkg)|| Extension replaces the User-Agent on websites, which allows you to fake the digital fingerprint of the researcher’s device, pretending to be a smartphone or iPad.| 
 |[ClearURLs](https://chrome.google.com/webstore/detail/clearurls/lckanjgmijmafbedllaakclkaicjfmnk?hl=en)|| Application for stripping tracking tags from URLs.| 
