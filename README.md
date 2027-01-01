@@ -56,7 +56,7 @@ For Chrome, Edge, Brave, Opera and Vivaldi, from the Chrome Web Store, where its
 
 ## The catalogue
 
-274 extensions in 14 groups, in alphabetical order within each group. Every link was opened in the first days of January 2027. An entry says so when we know that an extension is paid or sends what you look up to its maker.
+272 extensions in 14 groups, in alphabetical order within each group. Every link was opened in the first days of January 2027. An entry says so when we know that an extension is paid or sends what you look up to its maker.
 
 ### Capture, archive and evidence
 
@@ -123,7 +123,6 @@ Reverse image search, metadata and deepfake checks.
 | **AI Image Metadata Viewer** | [Chrome](https://chromewebstore.google.com/detail/ai-image-metadata-viewer/eclkbacnegmjhkkgjkekggcbolnmkipf) | Reads an image's EXIF and metadata for AI generation markers, such as Stable Diffusion, DALL-E and Midjourney information. |
 | **BENEDMO fact-check finder** | [Chrome](https://chromewebstore.google.com/detail/benedmo-fact-check-finder/fnokmioemkmfcaieceahnjgjkhhldgjo) | Finds Flemish and Dutch fact-checks for a web page or highlighted text. |
 | **Copyfish** | [Chrome](https://chromewebstore.google.com/detail/copyfish-%F0%9F%90%9F-free-ocr-soft/eenjdnjldapjajjofmldgmkjaienebbj) · [Firefox](https://addons.mozilla.org/en-US/firefox/addon/copyfish-ocr-software/) | Open-source OCR that copies and translates text from any part of the screen, including images, videos and PDFs. |
-| **Deep Fake Detector** | [Chrome](https://chromewebstore.google.com/detail/deep-fake-detector/ilciapfjhljiejbjmpjjfmgcljccenpk) | Detects deepfake video and audio content in the active tab. |
 | **EXIF Viewer Pro** | [Chrome](https://chromewebstore.google.com/detail/exif-viewer-pro/mmbhfeiddhndihdjeganjggkmjapkffm) | Shows the EXIF data of any image you view. |
 | **Exify** | [Chrome](https://chromewebstore.google.com/detail/exify/llhmhhnpmiikplpnkmbgbgmlenleecle) · [Firefox](https://addons.mozilla.org/en-US/firefox/addon/exify/) · [Edge](https://microsoftedge.microsoft.com/addons/detail/exify/jdccdgglhcfjfceflkbmggdokbaagclf) | Shows EXIF data and C2PA Content Credentials when you hover over an image on any website. |
 | **FaceCheck Reverse Image Search** | [Chrome](https://chromewebstore.google.com/detail/facecheck-reverse-image-s/ciocmmdeghlmioiedoggnlefllfpfmdj) | Searches the internet by face, through FaceCheck. |
@@ -365,7 +364,6 @@ Transcripts, comments, posts and profiles.
 | **Post Scraper** | [Chrome](https://chromewebstore.google.com/detail/post-scraper/lndejkjmnihiklfjhniiahgipepampga) | Exports Facebook posts to CSV, Excel and JSON, and downloads their photos and videos. |
 | **Posthaul** | [Website](https://panaweb.top/posthaul/) · [Chrome](https://chromewebstore.google.com/detail/mggnnibiajeibkjfooofijhggfaippep) | Exports X (Twitter) posts, replies, bookmarks and media to CSV, JSON or Markdown, locally and without the X API. |
 | **Posts & Comments Exporter for Facebook** | [Firefox](https://addons.mozilla.org/en-US/firefox/addon/facebook-data-exporter/) | Exports the posts and comments of Facebook groups, profiles and Pages to Excel, CSV or JSON. |
-| **Quick Facebook Search** | [Firefox](https://addons.mozilla.org/en-US/firefox/addon/quick-facebook-search/) | Search filters for Facebook: Pages, groups, Marketplace, events, videos, Reels and people. |
 | **Return YouTube Comment Username** | [Chrome](https://chromewebstore.google.com/detail/return-youtube-comment-us/kamibelompadnaekbellinmgbphoidmj) | Shows user names in place of handles in YouTube comments. |
 | **Scraping Meta SOCMINT** | [Firefox](https://addons.mozilla.org/en-US/firefox/addon/scraping-meta-socmint/) | Gets the ID details of Instagram, Facebook and LinkedIn accounts. |
 | **Social Switch** | [Chrome](https://chromewebstore.google.com/detail/social-switch-anonymous-i/elmbjjhgiifenlhffpjcjfkjmilbbfki) | Redirects Instagram and TikTok URLs to anonymous viewers. |
