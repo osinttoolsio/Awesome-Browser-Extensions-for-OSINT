@@ -74,7 +74,7 @@ https://www.youtube.com/watch?v=ekXS3y_s8k8
 |[Ubikron](https://www.ubikron.com/)||Chrome extension that speaks to a server (in the cloud or in your server room) and keeps track of sites you’ve browsed to. It saves screenshots of the sites as well as all the body text. |
 |[Vortimo OSINT-tool](https://chrome.google.com/webstore/detail/vortimo-osint-tool/mnakbpdnkedaegeiaoakkjafhoidklnf)||Helps in getting more information about name, phone number, email, and many more. | 
 |[Hunchly 2.0](https://chrome.google.com/webstore/detail/hunchly-20/amfnegileeghgikpggcebehdepknalbf)|| Helps in capture and organize online data for your investigations.| 
-|[ProofSnap](https://chromewebstore.google.com/detail/proofsnap-digital-evidenc/mfbhmfinogdedlgaoihbnmbldpabdhao)|| Helps in capturing a web page, including logged-in content, as a sealed evidence package with SHA-256 hashes, a signed manifest and a timestamp that anyone can verify offline.|
+|[ProofSnap](https://chromewebstore.google.com/detail/proofsnap-digital-evidenc/mfbhmfinogdedlgaoihbnmbldpabdhao)|| Helps in capturing a web page, including logged-in content, as a sealed evidence package with SHA-256 hashes, a signed manifest and a timestamp that anyone can verify offline. Paid, with a 7-day trial.|
 |[Selection Search](https://chrome.google.com/webstore/detail/selection-search/gipnlpdeieaidmmeaichnddnmjmcakoe)|| Helps you in searching for the selected text in multiple search engines| 
 |[Email Tracker](https://chrome.google.com/webstore/detail/email-tracker/bnompdfnhdbgdaoanapncknhmckenfog)||Helps you in finding out if your email has been read| 
 |[Geotrack Email Tracking with Geolocation](https://chrome.google.com/webstore/detail/geotrack-email-tracking-w/ciajnfanflofkddjdanppgnlpkkdclln)|| Helps you in Email tracking with geolocation right in Gmail, with real-time statistics| 
@@ -85,7 +85,7 @@ https://www.youtube.com/watch?v=ekXS3y_s8k8
 |[Fake news debunker by InVID & WeVerify](https://chrome.google.com/webstore/detail/fake-news-debunker-by-inv/mhccpoafgdgbhnjfhkcmgknndkeenfhe?hl=en)|| Helpful for journalists, fact-checkers and human right defenders in fact-checking and debunking tasks on social networks.| 
 |[TinEye Reverse Image Search](https://chrome.google.com/webstore/detail/tineye-reverse-image-sear/haebnnbpedcbhciplfhjjkbafijpncjl)|| Helpful in reverse image search and other features offered by Tineye| 
 |[Search by Image](https://chrome.google.com/webstore/detail/search-by-image/cnojnbdhbhnkbcieeekonklommdnndci)|| Helpful in reverse image search with support for various search engines, such as Google, Bing, Yandex, Baidu and TinEye.| 
-|[Reverse Image Search Anywhere](https://chromewebstore.google.com/detail/reverse-image-search-anyw/jmfdmdfnhkgbnpnpignhjcokpllbnhpp)|| Helpful in reverse image searching across Google Lens, Yandex, Bing and TinEye at once, including images that normally can't be reverse-searched such as Instagram, Pinterest and canvas images. Also does region capture and face search.| 
+|[Reverse Image Search Anywhere](https://chromewebstore.google.com/detail/reverse-image-search-anyw/jmfdmdfnhkgbnpnpignhjcokpllbnhpp)|| Helpful in reverse image searching across Google Lens, Yandex, Bing and TinEye at once, including images that normally can't be reverse-searched such as Instagram, Pinterest and canvas images. Also does region capture and face search. Images without a public link are uploaded to its server first.| 
 |[PhotOSINT](https://chrome.google.com/webstore/detail/photosint/gonhdjmkgfkokhkflfhkbiagbmoolhcd)|| Helpful in scanning images for exif metadata while browsing| 
 |[Resemble AI Deepfake Detector](https://chromewebstore.google.com/detail/resemble-ai-deepfake-dete/ligejojghpehckjpfldljdcckgcbngle)|| Helpful for scanning web images, videos, and audio for AI-generated or manipulated media with verdicts and confidence scores.| 
 |[Distill](https://chrome.google.com/webstore/detail/distill-web-monitor/inlikjemeeknofckkjolnjbpehgadgge?hl=en-US)|| Extension allows you to passively monitor changes on social pages.| 
@@ -180,6 +180,8 @@ https://www.youtube.com/watch?v=ekXS3y_s8k8
 |[Wappalyzer](https://chromewebstore.google.com/detail/wappalyzer-technology-pro/gppongmhjkpfnbhagpmjfkannfbllamg)|| Identifies the CMS, frameworks, analytics and other technologies a website runs on.|
 |[Hiya Deepfake Voice Detector](https://chromewebstore.google.com/detail/hiya-deepfake-voice-detec/akmieeldmgcllmokbpaibfelofjiilpc)|| Samples audio playing in a browser tab and scores how likely the voice is to be AI-generated.|
 |[Zotero Connector](https://chromewebstore.google.com/detail/zotero-connector/ekhagklcjbdpajgpjgmbionohlpdbjgc)|| Saves articles, pages and PDFs with their source details into a Zotero library for research notes and citations.|
+|[YouTube Transcript by Summarizer.tube](https://chromewebstore.google.com/detail/cemgnplbpjphbpknflpmjhmjhaheiane)|| Pulls the full transcript of a YouTube video, including auto-generated captions, and exports it as TXT, SRT, VTT or Markdown for keyword searching and archiving.| 
+|[YouTube Comment Search by Summarizer.tube](https://chromewebstore.google.com/detail/iggebnnaeajeepbkiflohojdlippnicp)|| Loads every comment on a video (not just the first page) and searches them by keyword or by author — useful when a single comment is the lead.| 
 
 **Firefox Extensions**
 
@@ -214,8 +216,6 @@ https://www.youtube.com/watch?v=ekXS3y_s8k8
 | Name |      | Description                | 
 | :-------- | :------- | :------------------------- | 
 |[1Lookup](https://www.1lookup.io/?ref=dheeraj)|| Free reverse phone and reverse email lookups, plus a number's carrier, line type and HLR status.| 
-|[YouTube Transcript by Summarizer.tube](https://chromewebstore.google.com/detail/cemgnplbpjphbpknflpmjhmjhaheiane)|| Pulls the full transcript of a YouTube video, including auto-generated captions, and exports it as TXT, SRT, VTT or Markdown for keyword searching and archiving.| 
-|[YouTube Comment Search by Summarizer.tube](https://chromewebstore.google.com/detail/iggebnnaeajeepbkiflohojdlippnicp)|| Loads every comment on a video (not just the first page) and searches them by keyword or by author — useful when a single comment is the lead.| 
 
 ## Credits -
 - [OSINT Browser Extension](https://github.com/cqcore/OSINT-Browser-Extensions)
