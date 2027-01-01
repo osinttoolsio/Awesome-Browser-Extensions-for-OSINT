@@ -1,289 +1,414 @@
-# Awesome Browser Extensions for OSINT
+<h1 align="center">Awesome Browser Extensions for OSINT</h1>
 
-A collection of awesome browser extension useful for OSINT along with their use case.
+<p align="center">
+  Browser extensions for open-source investigations: what each one does, where to get it,<br>
+  and what it sends to its maker, where we know.
+</p>
 
-## Some of our useful products for OSINT loves -
-Free weekly OSINT Newsletter - [osintupdates.com](https://osintupdates.com)
+<p align="center">
+  <a href="#the-catalogue"><b>The catalogue</b></a> ·
+  <a href="#osinttools-companion"><b>OSINTtools companion</b></a> ·
+  <a href="#add-an-extension"><b>Add an extension</b></a> ·
+  <a href="#more-from-osintverse"><b>More from OSINTverse</b></a>
+</p>
 
-Learn OSINT from Experts - [osintteam.com](https://osintteam.com)
+<p align="center">
+  Maintained by <a href="https://osinttools.io">OSINTtools.io</a>, by <a href="https://osintverse.com">OSINTverse</a>
+</p>
 
-Best OSINT Tools Directory - [osinttools.io](https://osinttools.io)
+---
 
-OSINT browser extensions, with store links and reviews - [osinttools.io/tools/browser-extensions](https://osinttools.io/tools/browser-extensions/)
+## OSINTtools companion
 
-Free OSINT Guides - [osintblogs.com](https://osintblogs.com)
+<a href="https://chromewebstore.google.com/detail/fpjbkojgnkihbclkipeolmlookgpngcb">
+  <img src="assets/osinttools-companion.png" alt="OSINTtools companion: an email address selected on a page, and beside it a panel listing the OSINT tools that take it" width="100%">
+</a>
 
-Open-source OSINT and attack-surface scanner - [spiderfootplus.com](https://spiderfootplus.com)
+**Right-click a lead on any page. See the tools that take it.** This is our own extension, made by the people who maintain this list.
 
-## Authors
+Select an email address, phone number, username, domain, IP address, URL, name or crypto wallet, right-click it, and a panel beside the page lists the tools in the [OSINTtools.io](https://osinttools.io) directory that take that kind of lead, with the editors' kit first. Where a tool's site takes the lead in its address, it opens with the lead filled in.
 
-- [OSINTTools](https://osinttools.io) by [OSINTverse](https://osintverse.com)
-  
-- [@dheerajydv19](https://www.twitter.com/dheerajydv19)
+- **Your lead is not sent to us.** The list of tools is downloaded once a day and matched in your browser. There are no analytics in it.
+- **You know where the lead goes before it goes.** Each row names the site that will receive it, and says whether the tool contacts the target and whether it needs an account.
+- **Free.** No account and no API key.
 
-- [@swayamsopnic](https://twitter.com/Swayamsopnic16)
+<p>
+  <a href="https://chromewebstore.google.com/detail/fpjbkojgnkihbclkipeolmlookgpngcb"><img src="https://img.shields.io/badge/Add_to_Chrome-1A3BD6?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Add to Chrome"></a>
+  <a href="https://osinttools.io/extension/"><img src="https://img.shields.io/badge/How_it_works-0B0B0C?style=for-the-badge" alt="How it works"></a>
+</p>
 
+For Chrome, Edge, Brave, Opera and Vivaldi, from the Chrome Web Store, where its name is still “OSINTtools.io: look up emails, domains, IPs”. The Firefox version is waiting for Mozilla's review.
 
-### Contributors - 
+---
 
-- [@0xhawk17](https://twitter.com/0xhawk17)
-- [@deFr0ggy](https://twitter.com/deFr0ggy)
-  
-## Documentation
+## Contents
 
-[1. What are Browser Extensions](#what-are-browser-extensions )
+- [The catalogue](#the-catalogue)
+  [Capture, archive and evidence](#capture-archive-and-evidence) · [Page monitoring](#page-monitoring) · [Images, video and media verification](#images-video-and-media-verification) · [Search, people and email](#search-people-and-email) · [IP, domain and threat intelligence](#ip-domain-and-threat-intelligence) · [Website technology and structure](#website-technology-and-structure) · [Social media and video](#social-media-and-video) · [Scraping and export](#scraping-and-export) · [Privacy and OPSEC](#privacy-and-opsec) · [Browser utilities](#browser-utilities)
+- [Other browsers](#other-browsers) and [web tools](#web-tools)
+- [No longer in the Chrome Web Store](#no-longer-in-the-chrome-web-store)
+- [Before you install one](#before-you-install-one)
+- [How to install a browser extension](#how-to-install-a-browser-extension)
+- [Add an extension](#add-an-extension)
+- [FAQ](#faq)
+- [More from OSINTverse](#more-from-osintverse)
+- [Authors and credits](#authors-and-credits)
 
-[2. How to install browser extension](#how-to-install-browser-extensions )
+## The catalogue
 
-[3. Browser Extensions for OSINT](#browser-extensions-for-osint )
+100 extensions in 10 groups, in alphabetical order within each group. Every link was opened on 1 January 2027. An entry says so when we know that an extension is paid or sends what you look up to its maker.
 
-[4. Points to keep in mind](#few-points-to-remember--)
+### Capture, archive and evidence
 
-[5. FAQs](#faq )
+Save what you saw before it changes, and find what a page used to say.
 
-## What are Browser Extensions?
+| Extension | Get it | What it does |
+| :-- | :-- | :-- |
+| **Archive Page** | [Chrome](https://chromewebstore.google.com/detail/archive-page/gcaimhkfmliahedmeklebabdgagipbia) · [Firefox](https://addons.mozilla.org/en-US/firefox/addon/archive-page/) | Sends the current page or a link to archive.today to save it or look up earlier snapshots. |
+| **ArchiveWeb.page** | [Chrome](https://chromewebstore.google.com/detail/webrecorder-archivewebpag/fpeoodllldobpkbkabpblcfaogecpndd) | Records the pages you browse into high-fidelity web archives and exports them as WARC or WACZ files. By Webrecorder. |
+| **FireShot** | [Chrome](https://chromewebstore.google.com/detail/full-page-screenshot-pdf/mcbpblocgmgfnpjjppndjkmgjaogfceg) · [Firefox](https://addons.mozilla.org/en-US/firefox/addon/fireshot/) | Captures the visible part, a selected area or the full length of a web page. |
+| **Forensic OSINT** | [Chrome](https://chromewebstore.google.com/detail/forensic-osint-full-page/jojaomahhndmeienhjihojidkddkahcn) | Captures web pages, social media posts and videos as hashed evidence, with PDF reports and case notes. |
+| **Hunchly 2.0** | [Chrome](https://chromewebstore.google.com/detail/hunchly-20/amfnegileeghgikpggcebehdepknalbf) | Captures and organizes the pages you visit during an investigation. |
+| **Nimbus Screen Capture** | [Firefox](https://addons.mozilla.org/en-US/firefox/addon/nimbus-screenshot/) | Takes screenshots and screen recordings of web pages. No longer in the Chrome Web Store. |
+| **PastPage** | [Chrome](https://chromewebstore.google.com/detail/pastpage-query-10+-web-ar/icpegbecignmplpkjjcegmjmfadpcpoo) · [Firefox](https://addons.mozilla.org/en-US/firefox/addon/pastpage-query-10-web-archives/) | Recovers broken or changed pages by querying the Wayback Machine and other web archives in parallel. |
+| **ProofSnap** | [Chrome](https://chromewebstore.google.com/detail/proofsnap-digital-evidenc/mfbhmfinogdedlgaoihbnmbldpabdhao) | Captures a web page, including logged-in content, as a sealed evidence package with SHA-256 hashes, a signed manifest and a timestamp that anyone can verify offline. Paid, with a 7-day trial. |
+| **Save Page WE** | [Chrome](https://chromewebstore.google.com/detail/save-page-we/dhhpefjklgkmgeafimnjhojgjamoafof) · [Firefox](https://addons.mozilla.org/en-US/firefox/addon/save-page-we/) | Saves a complete web page, as currently displayed, as a single HTML file that opens in any browser. |
+| **ScrapBee** | [Firefox](https://addons.mozilla.org/en-US/firefox/addon/scrapbee/) | Saves entire web pages for offline reading and keeps them organized. |
+| **Screenshot a Tab** | [Website](https://panaweb.top/screenshot-a-tab/) · [Chrome](https://chromewebstore.google.com/detail/jlmfhgkgdlhmemmlnlhglhlnemchdkdh) | Captures full-page screenshots of nested scrolling panels (Slack, Gmail, Notion, ChatGPT) as PNG, JPG or PDF, with local blur for redaction. |
+| **Screenshot YouTube** | [Chrome](https://chromewebstore.google.com/detail/screenshot-youtube/gjoijpfmdhbjkkgnmahganhoinjjpohk) | Takes a screenshot of any YouTube video with one click. |
+| **SingleFile** | [Chrome](https://chromewebstore.google.com/detail/singlefile/mpiodijhokgodhhofbcjdecpffjipkle) · [Firefox](https://addons.mozilla.org/en-US/firefox/addon/single-file/) | Saves a complete web page, with images and styles, as one HTML file you can keep as evidence. |
+| **Ubikron** | [Website](https://www.ubikron.com/) | A Chrome extension that talks to a server, in the cloud or in your own server room, and keeps track of the sites you browse: screenshots and all the body text. |
+| **Wayback Machine** | [Chrome](https://chromewebstore.google.com/detail/wayback-machine/fpnmgdkabkmnadcjpehmlllkndpkmiak) · [Firefox](https://addons.mozilla.org/en-US/firefox/addon/wayback-machine_new/) | The Internet Archive's own extension: go back in time to see how a page has changed. |
+| **Web Archives** | [Chrome](https://chromewebstore.google.com/detail/web-archives/hkligngkgcpcolhcnkgccglchdafcnao) · [Firefox](https://addons.mozilla.org/en-US/firefox/addon/view-page-archive/) | Opens archived and cached versions of a page on 10+ search engines and archives, such as the Wayback Machine and Archive.is. |
+| **Web Cache Viewer** | [Chrome](https://chromewebstore.google.com/detail/web-cache-viewer/pbkloffickinnlnmefmjmjbacohecpbd) | Right-click a link or page to open its Wayback Machine or Google Cache version. |
+| **Zotero Connector** | [Chrome](https://chromewebstore.google.com/detail/zotero-connector/ekhagklcjbdpajgpjgmbionohlpdbjgc) | Saves articles, pages and PDFs with their source details into a Zotero library for research notes and citations. |
 
-These are the programs that can be installed on a browser that can modify your experience or add functionality to the browser. These are created with the help of HTML, CSS, JavaScript, etc.
+<p align="right"><a href="#contents">↑ Contents</a></p>
 
+### Page monitoring
 
-## How to install browser extensions
+Be told when a page changes.
 
-The below int the method for installing browser extensions in Chorme.
-1.     Open Chrome web store website using the given link 
-       https://chrome.google.com/webstore/category/extensions
-    
-       Or
-                                
-       If you know the name/ link of the Chrome extension, proceed to 3 directly.
-2.     Find the extension which you want to install using the search box or manually.
-3.     Click on “Add to Chrome”, once the popup shows click on “Add extension” and the download will start automatically in a few seconds.
-4.     Click on the extension icon in the top right corner  above  Google account profile icon and check if the download successfully
+| Extension | Get it | What it does |
+| :-- | :-- | :-- |
+| **Distill Web Monitor** | [Chrome](https://chromewebstore.google.com/detail/distill-web-monitor/inlikjemeeknofckkjolnjbpehgadgge) · [Firefox](https://addons.mozilla.org/en-US/firefox/addon/distill-web-monitor-ff/) | Watches pages, such as social profiles, for changes. |
+| **Fetcher** | [Chrome](https://chromewebstore.google.com/detail/fetcher/hcjoaaeflhldlbmadokknllgaagbonla) | Fetches your favourite websites and combines them into one page. |
+| **Visualping** | [Chrome](https://chromewebstore.google.com/detail/visualping-website-change/pemhgklkefakciniebenbfclihhmmfcd) | A simple service for monitoring websites for changes. |
 
-The process is similar for all other browsers, also you can google for step by step tutorial.
+<p align="right"><a href="#contents">↑ Contents</a></p>
 
-#### Video Tutorial
+### Images, video and media verification
 
-https://www.youtube.com/watch?v=ekXS3y_s8k8
+Reverse image search, metadata and deepfake checks.
 
+| Extension | Get it | What it does |
+| :-- | :-- | :-- |
+| **EXIF Viewer Pro** | [Chrome](https://chromewebstore.google.com/detail/exif-viewer-pro/mmbhfeiddhndihdjeganjggkmjapkffm) | Shows the EXIF data of any image you view. |
+| **Fake news debunker by InVID & WeVerify** | [Chrome](https://chromewebstore.google.com/detail/fake-news-debunker-invid/mhccpoafgdgbhnjfhkcmgknndkeenfhe) | Helps journalists, fact-checkers and human rights defenders with fact-checking and debunking tasks on social networks. |
+| **Hiya Deepfake Voice Detector** | [Chrome](https://chromewebstore.google.com/detail/hiya-deepfake-voice-detec/akmieeldmgcllmokbpaibfelofjiilpc) | Samples audio playing in a browser tab and scores how likely the voice is to be AI-generated. |
+| **MetaOut Inspect & Strip** | [Chrome](https://chromewebstore.google.com/detail/metaout-inspect-strip/emhefghmiamenlplignkdcohdccjmgdc) | Inspects C2PA Content Credentials, AI generation prompts, EXIF and GPS metadata of web images, locally in the browser. |
+| **PhotOSINT** | [Chrome](https://chromewebstore.google.com/detail/photosint-%E2%80%93-exif-viewer-r/gonhdjmkgfkokhkflfhkbiagbmoolhcd) | Scans images for EXIF metadata as you browse. |
+| **Resemble AI Deepfake Detector** | [Chrome](https://chromewebstore.google.com/detail/resemble-ai-deepfake-dete/ligejojghpehckjpfldljdcckgcbngle) | Scans web images, videos and audio for AI-generated or manipulated media, with verdicts and confidence scores. |
+| **Reverse Image Search Anywhere** | [Chrome](https://chromewebstore.google.com/detail/reverse-image-search-anyw/jmfdmdfnhkgbnpnpignhjcokpllbnhpp) · [Firefox](https://addons.mozilla.org/en-US/firefox/addon/reverse-image-search-anywhere/) | Searches an image on Google Lens, Yandex, Bing and TinEye at once, including images that normally can't be searched, such as those on Instagram and Pinterest and canvas images. Also does region capture and face search. Images without a public link are uploaded to its server first. |
+| **RevEye Reverse Image Search** | [Chrome](https://chromewebstore.google.com/detail/reveye-reverse-image-sear/keaaclcjhehbbapnphnmpiklalfhelgf) | Right-click any image to search it on Google Lens, Bing, Yandex, TinEye or a custom engine. |
+| **Search by Image** | [Chrome](https://chromewebstore.google.com/detail/search-by-image/cnojnbdhbhnkbcieeekonklommdnndci) · [Firefox](https://addons.mozilla.org/en-US/firefox/addon/search_by_image/) | Reverse image search on several engines at once, such as Google, Bing, Yandex, Baidu and TinEye. |
+| **TinEye Reverse Image Search** | [Chrome](https://chromewebstore.google.com/detail/tineye-reverse-image-sear/haebnnbpedcbhciplfhjjkbafijpncjl) · [Firefox](https://addons.mozilla.org/en-US/firefox/addon/tineye-reverse-image-search/) | TinEye's own extension: right-click an image to find where else it appears. |
+| **xIFr** | [Firefox](https://addons.mozilla.org/en-US/firefox/addon/xifr/) | Shows the EXIF, IPTC and XMP metadata of images on web pages, including GPS location. |
 
-## Browser Extensions for OSINT
+<p align="right"><a href="#contents">↑ Contents</a></p>
 
-**Chrome Extension** -
-| Name |      | Description                | 
-| :-------- | :------- | :------------------------- | 
-|[Ubikron](https://www.ubikron.com/)||Chrome extension that speaks to a server (in the cloud or in your server room) and keeps track of sites you’ve browsed to. It saves screenshots of the sites as well as all the body text. |
-|[Vortimo OSINT-tool](https://chrome.google.com/webstore/detail/vortimo-osint-tool/mnakbpdnkedaegeiaoakkjafhoidklnf)||Helps in getting more information about name, phone number, email, and many more. | 
-|[Hunchly 2.0](https://chrome.google.com/webstore/detail/hunchly-20/amfnegileeghgikpggcebehdepknalbf)|| Helps in capture and organize online data for your investigations.| 
-|[ProofSnap](https://chromewebstore.google.com/detail/proofsnap-digital-evidenc/mfbhmfinogdedlgaoihbnmbldpabdhao)|| Helps in capturing a web page, including logged-in content, as a sealed evidence package with SHA-256 hashes, a signed manifest and a timestamp that anyone can verify offline. Paid, with a 7-day trial.|
-|[Selection Search](https://chrome.google.com/webstore/detail/selection-search/gipnlpdeieaidmmeaichnddnmjmcakoe)|| Helps you in searching for the selected text in multiple search engines| 
-|[Sourcepick](https://chromewebstore.google.com/detail/sourcepick/kifmhnidecbnbidbhdooofggbekanjhc)|| Builds site: filters for Google, Bing, DuckDuckGo and Brave from 69 groups of sources (forums, Reddit, docs, papers, Q&A), trimmed to each engine's operator limit.|
-|[Email Tracker](https://chrome.google.com/webstore/detail/email-tracker/bnompdfnhdbgdaoanapncknhmckenfog)||Helps you in finding out if your email has been read| 
-|[Geotrack Email Tracking with Geolocation](https://chrome.google.com/webstore/detail/geotrack-email-tracking-w/ciajnfanflofkddjdanppgnlpkkdclln)|| Helps you in Email tracking with geolocation right in Gmail, with real-time statistics| 
-|[Gotanda](https://chrome.google.com/webstore/detail/gotanda/jbmdcdfnnpenkgliplbglfpninigbiml)|| Helpful for searching OSINT information from some IOC in web page.(IP,Domain,URL,SNS...etc)| 
-|[Map Switcher](https://chrome.google.com/webstore/detail/map-switcher/fanpjcbgdinjeknjikpfnldfpnnpkelb?hl=en)|| Helpful in switching between different map services with a single click| 
-|[Magnifying Glass](https://chrome.google.com/webstore/detail/magnifying-glass/elhdjgjjmodgmhkokebhegekjooiaofm)|| Helpful in viewing a zoomed image within its radius, without disturbing the rest of the page.| 
-|[EXIF Viewer Pro](https://chrome.google.com/webstore/detail/exif-viewer-pro/mmbhfeiddhndihdjeganjggkmjapkffm)|| Helpful in quickly accessing exif data of any image you view.| 
-|[Fake news debunker by InVID & WeVerify](https://chrome.google.com/webstore/detail/fake-news-debunker-by-inv/mhccpoafgdgbhnjfhkcmgknndkeenfhe?hl=en)|| Helpful for journalists, fact-checkers and human right defenders in fact-checking and debunking tasks on social networks.| 
-|[TinEye Reverse Image Search](https://chrome.google.com/webstore/detail/tineye-reverse-image-sear/haebnnbpedcbhciplfhjjkbafijpncjl)|| Helpful in reverse image search and other features offered by Tineye| 
-|[Search by Image](https://chrome.google.com/webstore/detail/search-by-image/cnojnbdhbhnkbcieeekonklommdnndci)|| Helpful in reverse image search with support for various search engines, such as Google, Bing, Yandex, Baidu and TinEye.| 
-|[Reverse Image Search Anywhere](https://chromewebstore.google.com/detail/reverse-image-search-anyw/jmfdmdfnhkgbnpnpignhjcokpllbnhpp)|| Helpful in reverse image searching across Google Lens, Yandex, Bing and TinEye at once, including images that normally can't be reverse-searched such as Instagram, Pinterest and canvas images. Also does region capture and face search. Images without a public link are uploaded to its server first.| 
-|[MetaOut Inspect & Strip](https://chromewebstore.google.com/detail/metaout-inspect-strip/emhefghmiamenlplignkdcohdccjmgdc)|| Helpful for inspecting C2PA Content Credentials, AI generation prompts, EXIF, and GPS metadata on web images locally in Chrome.|
-|[PhotOSINT](https://chrome.google.com/webstore/detail/photosint/gonhdjmkgfkokhkflfhkbiagbmoolhcd)|| Helpful in scanning images for exif metadata while browsing| 
-|[Resemble AI Deepfake Detector](https://chromewebstore.google.com/detail/resemble-ai-deepfake-dete/ligejojghpehckjpfldljdcckgcbngle)|| Helpful for scanning web images, videos, and audio for AI-generated or manipulated media with verdicts and confidence scores.| 
-|[Distill](https://chrome.google.com/webstore/detail/distill-web-monitor/inlikjemeeknofckkjolnjbpehgadgge?hl=en-US)|| Extension allows you to passively monitor changes on social pages.| 
-|[Visualping](https://chrome.google.com/webstore/detail/visualping/pemhgklkefakciniebenbfclihhmmfcd)|| A simple service for monitoring websites for changes.| 
-|[Fetcher](https://chrome.google.com/webstore/detail/fetcher/hcjoaaeflhldlbmadokknllgaagbonla/)|| Extension fetches from your favourite websites, and combines them into one| 
-|[FireShot](https://chrome.google.com/webstore/detail/take-webpage-screenshots/mcbpblocgmgfnpjjppndjkmgjaogfceg?hl=en-US)|| Allows you to quickly take a screenshot of a web page in full screen mode.| 
-|[Nimbus Screenshot & Screen Video Recorder](https://chrome.google.com/webstore/detail/nimbus-screenshot-screen/bpconcjcammlapcogcnnelfmaeghhagj)|| Helpful for taking screenshots and video recording web pages.| 
-|[Go Back in Time](https://chrome.google.com/webstore/detail/go-back-in-time/hgdahcpipmgehmaaankiglanlgljlakj)|| Allows you to view an archived version of a web page.| 
-|[PastPage](https://chromewebstore.google.com/detail/pastpage-query-10+-web-ar/icpegbecignmplpkjjcegmjmfadpcpoo)|| Helps recover broken or changed pages by querying the Wayback Machine and other web archives in parallel.|
-|[The Wayback Machine](https://chrome.google.com/webstore/detail/wayback-machine/fpnmgdkabkmnadcjpehmlllkndpkmiak)|| Extension of the Internet Archive| 
-|[Web Cache Viewer](https://chrome.google.com/webstore/detail/web-cache-viewer/pbkloffickinnlnmefmjmjbacohecpbd)|| lets you right-click on any link or page to view the Wayback Machine or Google Cache versions of that page.| 
-|[Blockchain.info](https://chrome.google.com/webstore/detail/blockchaininfo-address-se/aipmpbhchlkopmpoaipbelfpniojcnkb)|| Helps to find info on bitcoin address.| 
-|[Blockchair](https://chrome.google.com/webstore/detail/blockchair/fhhkkooikehnkaodebbfnkinedlllcfk)|| Block explorer and anonymous crypto portfolio tracker for Bitcoin, Ethereum, and others in your browser.| 
-|[Breadcrumbs Blockchain Investigate](https://chrome.google.com/webstore/detail/breadcrumbs-blockchain-in/dlnalaneihafdkdcekejdekiclgdghka)|| Investigation tool to get more details on any Ethereum address’s activity.|
-|[Instant Data Scraper](https://chrome.google.com/webstore/detail/instant-data-scraper/ofaokhiedipichpaobibbnahnkdoiiah)|| An automatic data scraping tool for any website.| 
-|[Data Scraper](https://chrome.google.com/webstore/detail/data-scraper-easy-web-scr/nndknepjnldbdbepjfgmncbggmopgden)|| Extracts data out of HTML web pages and imports it into Microsoft Excel spreadsheets.| 
-|[Table to Excel by TidyKit](https://chromewebstore.google.com/detail/table-to-excel-by-tidykit/nigijjipcfdonpdhpfjiblofcbilohng)|| Copies HTML tables to spreadsheets or exports CSV and XLSX, with merged cells filled in. Table processing stays in the browser.|
-|[Email extract](https://chrome.google.com/webstore/detail/email-extract/ejecpjcajdpbjbmlcojcohgenjngflac)|| Helps in finding email addresses on the pages you visit.| 
-|[Hunter](https://chrome.google.com/webstore/detail/hunter-email-finder-exten/hgmhmanijnjhaffoampdlllchpolkdnj)|| Extension to find an email address on any website with one click.| 
-|[MEGA](https://chrome.google.com/webstore/detail/mega/bigefpfhnfcobdlfbedofhhaibnlghod)|| Excellent file hosting service and a fairly secure messenger all rolled into one.|
-|[OSIRIS](https://chrome.google.com/webstore/detail/osiris-osint-reputation-i/jjdjccppehnjdennppcnlnaadcdlffdf)|| Extension for IoC reputation analysis.| 
-|[Sputnik](https://chrome.google.com/webstore/detail/sputnik/manapjdamopgbpimgojkccikaabhmocd)|| Extension to quickly and easily search for IP addresses, domains, file hashes and URLs using free resources.| 
-|[IP Address and Domain Information](https://chrome.google.com/webstore/detail/ip-address-and-domain-inf/lhgkegeccnckoiliokondpaaalbhafoa)|| The module displays detailed information about the current website.| 
-|[Shodan](https://chrome.google.com/webstore/detail/shodan/jjalcfnidlmpjhdfepjhjbhnhkbgleap)|| This plugin tells you where the website is hosted (country, city), who owns the IP and what other services/ ports are open.| 
-|[Pulsedive Threat Intelligence](https://chrome.google.com/webstore/detail/pulsedive-threat-intellig/gdbemlfgncdmmljmkkcemfedbbfgghcp)|| Free analyst-centric threat intelligence platform that offers comprehensive.|
-|[Mitaka](https://chrome.google.com/webstore/detail/mitaka/bfjbejmeoibbdpfdbmbacmefcbannnbg)|| Extension for searching IP, domain, URL, hash, etc. via the context menu.| 
-|[VPNDetection: IP address lookup](https://chromewebstore.google.com/detail/vpndetection-ip-address-l/kfljannoobgfmbcjobeionephndlnhgi)|| Select an IP on any page to see if it's a VPN, proxy, Tor exit or hosting address.| 
-|[CrowdScrape](https://chrome.google.com/webstore/detail/crowdscrape/jjplaeklnlddpkbbdbnogmppffokemej)|| Plugin designed to allow you to be able to scrape indicators from various websites and in-browser documents such as PDF reports.| 
-|[ZoomEye Tools](https://chrome.google.com/webstore/detail/zoomeye-tools/bdoaeiibkccgkbjbmmmoemghacnkbklj)|| Plugin tells you where the website is hosted (country, city), who owns the IP and what other services/ ports are open.| 
-|[FOFA Pro View](https://chrome.google.com/webstore/detail/fofa-pro-view/dobbfkjhgbkmmcooahlnllfopfmhcoln)|| Plugin tells you where the website is hosted (country, city), who owns the IP and what other services/ ports are open.| 
-|[NoScript](https://chrome.google.com/webstore/detail/noscript/doojmbjmlfjjnbmnoijecmcbfeoakpjm/%7D)|| Allows you to run JavaScript, Flash, Java and other executable content only from trusted domains of your choice.|
-|[HTTPS Everywhere](https://chrome.google.com/webstore/detail/https-everywhere/gcbommkclmclpchllfjekcdonpmejbdp)|| Encrypts your communication with many major websites, making your web surfing more secure.| 
-|[Vytal](https://chrome.google.com/webstore/detail/vytal/ncbknoohfjmcfneopnfkapmkblaenokb)|| Extension that changes your location to match your VPN.| 
-|[Vulners Web Scanner](https://chrome.google.com/webstore/detail/vulners-web-scanner/dgdelbjijbkahooafjfnonijppnffhmd)|| Vulnerability scanner based on the vulners.com vulnerability database. | 
-|[User-Agent Switcher and Manager](https://chrome.google.com/webstore/detail/user-agent-switcher-and-m/bhchdcejhohfmigjafbampogmaanbfkg)|| Extension replaces the User-Agent on websites, which allows you to fake the digital fingerprint of the researcher’s device, pretending to be a smartphone or iPad.| 
-|[Spoof Me](https://chromewebstore.google.com/detail/spoof-me/onbjkmhileedchimkcmieeiomipdljki)|| Switches between full browser identities (user agent, language, timezone, screen, hardware) so the researcher's real device and locale are not exposed, and shows which sites are fingerprinting you.|
-|[ClearURLs](https://chrome.google.com/webstore/detail/clearurls/lckanjgmijmafbedllaakclkaicjfmnk?hl=en)|| Application for stripping tracking tags from URLs.| 
-|[uBlock Origin](https://chrome.google.com/webstore/detail/ublock-origin/cjpalhdlnbpafiamejdnhcphjbkeiagm)|| Best app for blocking ads and trackers on the internet today.|
-|[Downscript](https://panaweb.top/downscript/)|| Extracts YouTube transcripts/subtitles (TXT, SRT, VTT, Markdown) and searches/exports YouTube comments & replies (TXT, MD, CSV, JSON) locally in the browser with no API key.|
-|[Screenshot a Tab](https://panaweb.top/screenshot-a-tab/)|| Captures full-page screenshots of nested scrolling panels (Slack, Gmail, Notion, ChatGPT) as PNG, JPG, or linked PDFs with local auto-blur for redaction.|
-|[Posthaul](https://panaweb.top/posthaul/)|| Exports X (Twitter) posts, replies, bookmarks, and media locally to CSV, JSON, or Markdown without paying for the X API.|
-|[AdNauseam](https://adnauseam.io/)|| An ad blocker.| 
-|[Extensity](https://chrome.google.com/webstore/detail/extensity/jjmflmamggggndanpgfnpelongoepncg)|| Quickly enable/disable Google Chrome extensions.| 
-|[Extension Manager](https://chrome.google.com/webstore/detail/extension-manager/gjldcdngmdknpinoemndlidpcabkggco)|| Google Chrome extensions manager.| 
-|[BuiltWith Technology Profiler](https://chrome.google.com/webstore/detail/builtwith-technology-prof/dapjbgnjinbpoindlpdmhochffioedbn)|| Lets you find out what a website is built with by a simple click.| 
-|[Email extract](https://chrome.google.com/webstore/detail/email-extract/ejecpjcajdpbjbmlcojcohgenjngflac)|| searches email addresses on pages you visit.|
-|[Ghostery – Privacy Ad Blocker](https://chrome.google.com/webstore/detail/ghostery-%E2%80%93-privacy-ad-blo/mlomiejdfkolichcflejclcbmpeaniij?hl=en)|| Block ads, stop trackers and speed up websites.| 
-|[Hunter - Email Finder Extension](https://chrome.google.com/webstore/detail/hunter-email-finder-exten/hgmhmanijnjhaffoampdlllchpolkdnj)|| Find email addresses from anywhere on the web, with just one click.|
-|[Instant Data Scraper](https://chrome.google.com/webstore/detail/instant-data-scraper/ofaokhiedipichpaobibbnahnkdoiiah)|| Instant Data Scraper extracts data from web pages and exports it as Excel or CSV files| 
-|[IP Address and Domain Information](https://chrome.google.com/webstore/detail/ip-address-and-domain-inf/lhgkegeccnckoiliokondpaaalbhafoa)||  See detailed information about every IP Address, Domain Name and Provider.| 
-|[Mitaka](https://chrome.google.com/webstore/detail/mitaka/bfjbejmeoibbdpfdbmbacmefcbannnbg?hl=en)|| extension for searching IP, domain, URL, hash, etc. via the context menu.| 
-|[Save to Pocket](https://chrome.google.com/webstore/detail/save-to-pocket/niloccemoadcdkdjlinkgdfekeahmflj)|| The easiest, fastest way to capture articles, videos, and more.| 
-|[Simplescraper — a fast and free web scraper](https://chrome.google.com/webstore/detail/simplescraper-%E2%80%94-a-fast-an/lnddbhdmiciimpkbilgpklcglkdegdkg)|| Scrape website data and table data in seconds|
-|[Sputnik](https://chrome.google.com/webstore/detail/sputnik/manapjdamopgbpimgojkccikaabhmocd)|| quickly and easily search IPs, Domains, File Hashes, and URLs| 
-|[Unpaywall](https://chrome.google.com/webstore/detail/unpaywall/iplffkdpngmdjhlpjmppncnlhomiipha)|| for accessing articles that are available elsewhere for free.| 
-|[Wappalyzer](https://addons.mozilla.org/en-US/firefox/addon/wappalyzer/)|| Helpful in identifying technologies on websites.| 
-|[Scan WP - WordPress Theme and Plugin Detector](https://chrome.google.com/webstore/detail/scan-wp-wordpress-theme-a/jgepgcdhakjacecafilmhdnifekocmcl)|| Detects what theme and plugins are used in the Wordpress website| 
-|[Fake Profile Detector (Deepfake, GAN)](https://chrome.google.com/webstore/detail/fake-profile-detector-dee/jbpcgcnnhmjmajjkgdaogpgefbnokpcc)|| Detects if that image contains a GAN generated or real person!|
-|[Screenshot YouTube](https://chrome.google.com/webstore/detail/screenshot-youtube/gjoijpfmdhbjkkgnmahganhoinjjpohk)|| Take a screenshot of any YouTube video with one click.| 
-|[Canvas Fingerprint Defender](https://chrome.google.com/webstore/detail/canvas-fingerprint-defend/lanfdkkpgfjfdikkncbnojekcppdebfp)|| Lets you easily hide your real canvas fingerprint by reporting a random fake value.| 
-|[Chaff](https://chrome.google.com/webstore/detail/chaff/jgjhamliocfhehbocekgcddfjpgdjnje)|| Generate random web browsing traffic to obfuscate actual browsing behavior to avoid profiling through 3rd party observation.| 
-|[ClearURLs](https://chrome.google.com/webstore/detail/clearurls/lckanjgmijmafbedllaakclkaicjfmnk)|| Automatically remove tracking elements from URLs to help protect your privacy when browse through the Internet.| 
-|[Location Guard](https://chrome.google.com/webstore/detail/location-guard/cfohepagpmnodfdmjliccbbigdkfcgia)|| Hide your geographic location from websites.|
-|[Decentraleyes](https://chrome.google.com/webstore/detail/decentraleyes/ldpochfccmkkmhdbclfhpagapcfdljkj)|| Protects you against tracking through "free", centralized, content delivery.| 
-|[Netcraft Extension](https://addons.mozilla.org/en-US/firefox/addon/netcraft-toolbar/)|| Provides comprehensive site information and protection from phishing and malicious JavaScript when browsing the web|
-|[Image Downloader - Save photos and pictures](https://chrome.google.com/webstore/detail/image-downloader-save-pho/lbohagbplppjcpllnhdichjldhfgkicb)|| Find, choose and download images you need from any web pages or select all to bulk image download.| 
-|[iStoryTracker](https://chromewebstore.google.com/detail/istorytracker/jiglcajkfkejkpjflloigcjfmgmkdghk)||Saves available Stories and exports all posts and Reels from a public Instagram profile to ZIP files for offline review. Stories are looked up through its server; a few free downloads, then paid.|
-|[L.O.C](https://chrome.google.com/webstore/detail/loc/eojdckfcadamkapabechhbnkleligand)|| collection of tools to help Facebook users with a downloading content and analysis.|
-|[Return YouTube Comment Username](https://chrome.google.com/webstore/detail/return-youtube-comment-us/kamibelompadnaekbellinmgbphoidmj)|| Replaces the "handle" in the YouTube comments section to user name| 
-|[YouTube Transcript & AI Summary](https://chromewebstore.google.com/detail/youtube-transcript-ai-sum/bbappnicmjmiliipjcmciaffiglmoekd)|| Shows a searchable, timestamped transcript beside the YouTube player in any caption language the video has; find names or phrases in long videos, jump to the moment, export TXT/SRT/VTT. On channels with 10,000 or more subscribers, it sends the ID, title, channel and captions of videos you open to its server, linked to your account if you are signed in.|
-|[TikNote: Video Downloader and Saver](https://chrome.google.com/webstore/detail/tiknote-video-downloader/jilgamolkonoalagcpgjjijaclacillb)|| Download TikTok™ videos without watermark.| 
-|[TT Downloader](https://chrome.google.com/webstore/detail/tt-downloader/blbckhiepgpniilpmlionnkjoeehhgao?hl=en-GB)|| Download Tik tok Videos and Mass Downloads|
-|[Video Downloader Plus](https://chrome.google.com/webstore/detail/video-downloader-plus/hkdmdpdhfaamhgaojpelccmeehpfljgf)|| The fastest and easiest way to download any video from any website.| 
-|[Uniform Timezone Extension](https://chrome.google.com/webstore/detail/uniform-timezone-extensio/fhpdgikedeljapdckiegnjiendkhphlg)|| Brings standardization to social media posts' dates and times.| 
-|[Linkclump](https://chrome.google.com/webstore/detail/linkclump/lfpjkncokllnfokkgpkobnkbkmelfefj)|| Lets you open, copy or bookmark multiple links at the same time.| 
-|[OpenLink Structured Data Sniffer](https://chrome.google.com/webstore/detail/openlink-structured-data/egdaiaihbdoiibopledjahjaihbmjhdj)|| Reveals structured metadata (Microdata, RDFa, JSON-LD, Turtle, etc.) embedded within HTML documents.| 
-|[Link Gopher](https://chrome.google.com/webstore/detail/link-gopher/bpjdkodgnbfalgghnbeggfbfjpcfamkf)|| Extracts all links from web page, sorts them, removes duplicates, and displays them in a new tab for copy and paste into other systems.|
-|[Page Monitor](https://chrome.google.com/webstore/detail/page-monitor/ogeebjpdeabhncjpfhgdibjajcajepgg)|| Stays in the background and monitors web pages for changes.| 
-|[Pulsedive Threat Intelligence](https://chrome.google.com/webstore/detail/pulsedive-threat-intellig/gdbemlfgncdmmljmkkcemfedbbfgghcp)|| Highlight IPs, domains, and URLs on any website to enrich them using Pulsedive's free threat intelligence data set.| 
-|[Save Page WE](https://chrome.google.com/webstore/detail/save-page-we/dhhpefjklgkmgeafimnjhojgjamoafof)|| Save a complete web page (as curently displayed) as a single HTML file that can be opened in any browser.|
-|[ThreatPinch Lookup](https://chrome.google.com/webstore/detail/threatpinch-lookup/ljdgplocfnmnofbhpkjclbefmjoikgke)|| Add threat intelligence hover tool tips. IPv4, MD5, SHA2, CVE, FQDN or add your own ThreatIntel IOC. Use any REST API.|
-|[Web Archives](https://chrome.google.com/webstore/detail/web-archives/hkligngkgcpcolhcnkgccglchdafcnao)|| View archived and cached versions of web pages on 10+ search engines, such as the Wayback Machine, Archive.is and Google.| 
-|[Nimbus Screenshot & Screen Video Recorder](https://chrome.google.com/webstore/detail/nimbus-screenshot-screen/bpconcjcammlapcogcnnelfmaeghhagj)|| Screen Capture FULL Web page or any part. Edit screenshots. Record screencasts - record video from your screen.| 
-|[FOCA Files Finder](https://chrome.google.com/webstore/detail/foca-files-finder/mhobefinhafbleanihidiifaedcceoij)|| Scans for available files for a website and provide with the download link for analyzing locally.
-|[SingleFile](https://chromewebstore.google.com/detail/singlefile/mpiodijhokgodhhofbcjdecpffjipkle)|| Saves a complete web page, with images and styles, as one HTML file you can keep as evidence.|
-|[ArchiveWeb.page](https://chromewebstore.google.com/detail/webrecorder-archivewebpag/fpeoodllldobpkbkabpblcfaogecpndd)|| Records the pages you browse into high-fidelity web archives and exports them as WARC or WACZ files. By Webrecorder.|
-|[Forensic OSINT](https://chromewebstore.google.com/detail/forensic-osint-full-page/jojaomahhndmeienhjihojidkddkahcn)|| Captures web pages, social media posts and videos as hashed evidence, with PDF reports and case notes.|
-|[Archive Page](https://chromewebstore.google.com/detail/archive-page/gcaimhkfmliahedmeklebabdgagipbia)|| Sends the current page or a link to archive.today to save it or look up existing snapshots.|
-|[RevEye Reverse Image Search](https://chromewebstore.google.com/detail/reveye-reverse-image-sear/keaaclcjhehbbapnphnmpiklalfhelgf)|| Right-click any image to search it on Google Lens, Bing, Yandex, TinEye or a custom engine.|
-|[Web Scraper](https://chromewebstore.google.com/detail/web-scraper-free-web-scra/jnhgnonknehpejjnehehllkliplmbmhn)|| Point-and-click scraper that crawls multi-page and dynamic sites and exports the data to CSV or XLSX.|
-|[Bulk URL Opener](https://chromewebstore.google.com/detail/bulk-url-opener-extension/hgenngnjgfkdggambccohomebieocekm)|| Opens a pasted list of URLs in tabs or windows, useful for checking many search results or profiles at once.|
-|[urlscan.io](https://chromewebstore.google.com/detail/urlscanio/loehkbkhflmmkempgkdpkkhghdiegicp)|| Official urlscan.io extension: submit the page or a link for a scan and look up earlier scans (needs an API key).|
-|[Censys](https://chromewebstore.google.com/detail/censys/cjcbocemonlaehhhpeaadmgakfofjlll)|| Looks up an IP address's open ports, services, location and WHOIS, and searches highlighted text in Censys.|
-|[VT4Browsers](https://chromewebstore.google.com/detail/vt4browsers-+-google-ti/efbjojhplkelaegfbieplglfidafgoka)|| VirusTotal's official extension: highlights IPs, domains, URLs and hashes on a page and shows their VirusTotal reports.|
-|[Scanify Web Guardian](https://chromewebstore.google.com/detail/scanify-web-guardian/iiailphaegkfbdjfbelkpfeciakdcobf)|| Shows link risk scores and phishing warnings beside links while you investigate a page. Open a verdict for the destination and a deeper URL scan. A free Scanify account includes 1,000 free API credits as a one-time allowance.|
-|[Wappalyzer](https://chromewebstore.google.com/detail/wappalyzer-technology-pro/gppongmhjkpfnbhagpmjfkannfbllamg)|| Identifies the CMS, frameworks, analytics and other technologies a website runs on.|
-|[Hiya Deepfake Voice Detector](https://chromewebstore.google.com/detail/hiya-deepfake-voice-detec/akmieeldmgcllmokbpaibfelofjiilpc)|| Samples audio playing in a browser tab and scores how likely the voice is to be AI-generated.|
-|[Zotero Connector](https://chromewebstore.google.com/detail/zotero-connector/ekhagklcjbdpajgpjgmbionohlpdbjgc)|| Saves articles, pages and PDFs with their source details into a Zotero library for research notes and citations.|
-|[YouTube Transcript by Summarizer.tube](https://chromewebstore.google.com/detail/cemgnplbpjphbpknflpmjhmjhaheiane)|| Pulls the full transcript of a YouTube video, including auto-generated captions, and exports it as TXT, SRT, VTT or Markdown for keyword searching and archiving.| 
-|[YouTube Comment Search by Summarizer.tube](https://chromewebstore.google.com/detail/iggebnnaeajeepbkiflohojdlippnicp)|| Loads every comment on a video (not just the first page) and searches them by keyword or by author — useful when a single comment is the lead.| 
-|[AWAGAM TLD, Domain, and URL Blocker](https://chromewebstore.google.com/detail/ia-defensa-awagam-tld-dom/efnpgpiffjglnijemnmdkemiliiialbm)|| Blocklist-based and configurable extension to prevent navigating to and loading from configured TLDs, domains, and URLs.|
-|[New Tab Traffic Randomizer](https://chromewebstore.google.com/detail/ia-defensa-new-tab-traffi/albacpkkpmjpmhlgmkfmnedcbjflibpd)|| Opens new tabs with random (and configurable) web pages, for improved traffic privacy.|
-|[Searcher](https://chromewebstore.google.com/detail/ia-defensa-searcher/lbeplcjbfdepkohcmmionehhodkipkhd)|| Triggers realistic searches on websites, to obscure search behavior.|
-|[iFollowTracker](https://chromewebstore.google.com/detail/ifollowtracker-for-instag/ijhkhodnjfdogpidfpamkmghhfkfopgh)||Helpful for researching public Instagram profiles (recent follows, follower lists, and unfollow changes) without an Instagram login. The username you look up is sent to its server.|
-|[List & Table Scraper](https://chromewebstore.google.com/detail/list-table-web-scraper-ex/jikilncomjfjaphhffkghehnackohggf)|| Finds the table or list on a page and exports it to CSV, Excel or JSON; follows Next pages (10 free, up to 500 with Pro).|
-|[CleanTranscript](https://chromewebstore.google.com/detail/lbjobeohjnfkkhjdolkhngikbecnabeo)|| Extracts clean YouTube transcripts (TXT, SRT, VTT, Markdown) in one click ([Firefox](https://addons.mozilla.org/en-US/firefox/addon/cleantranscript/), [Edge](https://microsoftedge.microsoft.com/addons/detail/nlihobpplapgcddcnalcanlliclgkdfh), [Web](https://cleantranscript.com/)).|
-|[SERP AI](https://chromewebstore.google.com/detail/serp-ai/mcfkledjkojknnjnbfchciinbplkjdhb)|| Analyzes and compares the pages in Google results with AI, and tracks keyword rankings. The keywords and URLs you analyze are sent to its server.|
+### Search, people and email
 
-**Firefox Extensions**
+Search smarter, and work with names, addresses and wallets.
 
-| Name |      | Description                | 
-| :-------- | :------- | :------------------------- | 
-|[Multi-Account Containers](https://addons.mozilla.org/en-US/firefox/addon/multi-account-containers/)|| Allows you to open tabs which are completely isolated from each other and don't share the same cookies, session data, or other information.| 
-|[FireShot: Full Web Page Screenshots](https://addons.mozilla.org/en-US/firefox/addon/fireshot/)|| Allows you to capture and save the visible part, a selected area of the page or the full web page, including parts that are not visible.|
-|[uBlock Origin](https://addons.mozilla.org/en-US/firefox/addon/ublock-origin/)|| Helps in enhancing security of the browser by blocking ads, trackers, and malware sites.| 
-|[DownThemAll!](https://addons.mozilla.org/en-US/firefox/addon/downthemall/)|| Allows you to download all media, like videos and images, from a website and save them on your computer.| 
-|[ScrapBee](https://addons.mozilla.org/en-US/firefox/addon/scrapbee/)|| Allows you to save entire web pages for offline access and allowing them to organize for a good overview.| 
-|[Search by Image](https://addons.mozilla.org/en-US/firefox/addon/search_by_image/)|| Allows you to conduct a reverse image search on multiple databases (like Google, Bing, Yandex, TinEye, SauceNAO, IQDB) at the same time by right-clicking on the image on the website.| 
-|[User-Agent Switcher and Manager](https://addons.mozilla.org/en-US/firefox/addon/user-agent-string-switcher/)|| Allows you to alter your user-agent string to indicate you’re on a different device.|
-|[Spoof Me](https://addons.mozilla.org/en-US/firefox/addon/spoof-me/)|| Switches between full browser identities (user agent, language, timezone, screen, hardware) and shows which sites are fingerprinting you.|
-|[NoScript Security Suite](https://addons.mozilla.org/en-US/firefox/addon/noscript/)|| Allow potentially malicious web content to run only from sites you trust.| 
-|[Privacy Badger](https://addons.mozilla.org/en-US/firefox/addon/privacy-badger17/)|| Allows to block invisible trackers automatically.| 
-|[Cookie AutoDelete](https://addons.mozilla.org/en-US/firefox/addon/cookie-autodelete/)|| Allows you to control your cookies.| 
-|[Shodan](https://addons.mozilla.org/en-US/firefox/addon/shodan-addon/)|| Tells you where the website is hosted (country, city), who owns the IP and what other services/ ports are open.| 
-|[Netcraft Extension](https://addons.mozilla.org/en-US/firefox/addon/netcraft-toolbar/)|| Provides comprehensive site information and protection from phishing and malicious JavaScript when browsing the web|
-|[Wappalyzer](https://addons.mozilla.org/en-US/firefox/addon/wappalyzer/)|| Helpful in identifying technologies on websites.| 
-|[PastPage](https://addons.mozilla.org/en-US/firefox/addon/pastpage-query-10-web-archives/)|| Helps recover broken or changed pages by querying the Wayback Machine and other web archives in parallel.|
-|[Wayback Machine](https://addons.mozilla.org/en-US/firefox/addon/wayback-machine_new/)|| Allows to go back in time to see how a website has changed through the history of the Web.|
-|[SingleFile](https://addons.mozilla.org/en-US/firefox/addon/single-file/)|| Saves a complete web page as one HTML file.|
-|[Sputnik](https://addons.mozilla.org/en-US/firefox/addon/sputnik-osint/)|| Sends a selected IP, domain, hash or URL to free OSINT and threat intelligence lookup sites.|
-|[xIFr](https://addons.mozilla.org/en-US/firefox/addon/xifr/)|| Shows the EXIF, IPTC and XMP metadata of images on web pages, including GPS location.|
-|[Archive Page](https://addons.mozilla.org/en-US/firefox/addon/archive-page/)|| Sends the current page or a link to archive.today to save it or look up snapshots.|
-|[urlscan.io](https://addons.mozilla.org/en-US/firefox/addon/urlscan-io/)|| Submits pages to urlscan.io and looks up earlier scans.|
-|[Link Gopher](https://addons.mozilla.org/en-US/firefox/addon/link-gopher/)|| Extracts all links from a page, removes duplicates and lists them for copying.|
-|[Web Scraper](https://addons.mozilla.org/en-US/firefox/addon/web-scraper/)|| Point-and-click scraper that exports site data to CSV or XLSX.|
-|[List & Table Scraper](https://addons.mozilla.org/firefox/addon/list-table-scraper/)|| Finds the table or list on a page and exports it to CSV, Excel or JSON; follows Next pages (3 free, up to 500 with Pro).|
+| Extension | Get it | What it does |
+| :-- | :-- | :-- |
+| **Blockchair** | [Chrome](https://chromewebstore.google.com/detail/blockchair/fhhkkooikehnkaodebbfnkinedlllcfk) · [Firefox](https://addons.mozilla.org/en-US/firefox/addon/blockchair/) | Block explorer and anonymous crypto portfolio tracker for Bitcoin, Ethereum and other chains. |
+| **Email extract** | [Chrome](https://chromewebstore.google.com/detail/email-extract-email-extra/ejecpjcajdpbjbmlcojcohgenjngflac) | Finds the email addresses on the pages you visit. |
+| **Email Tracker** | [Chrome](https://chromewebstore.google.com/detail/email-tracker-+-email-tra/bnompdfnhdbgdaoanapncknhmckenfog) | Shows whether an email you sent has been read. |
+| **Geotrack Email Tracking with Geolocation** | [Chrome](https://chromewebstore.google.com/detail/geotrack-email-tracking-w/ciajnfanflofkddjdanppgnlpkkdclln) | Email tracking with geolocation inside Gmail, with real-time statistics. |
+| **Hunter** | [Chrome](https://chromewebstore.google.com/detail/hunter-email-finder-exten/hgmhmanijnjhaffoampdlllchpolkdnj) · [Firefox](https://addons.mozilla.org/en-US/firefox/addon/hunterio/) | Finds the email addresses behind any website with one click. |
+| **Selection Search** | [Chrome](https://chromewebstore.google.com/detail/selection-search/gipnlpdeieaidmmeaichnddnmjmcakoe) | Searches the selected text in several search engines. |
+| **SERP AI** | [Chrome](https://chromewebstore.google.com/detail/serp-ai-google-search-seo/mcfkledjkojknnjnbfchciinbplkjdhb) | Analyzes and compares the pages in Google results with AI, and tracks keyword rankings. The keywords and URLs you analyze are sent to its server. |
+| **Sourcepick** | [Chrome](https://chromewebstore.google.com/detail/sourcepick/kifmhnidecbnbidbhdooofggbekanjhc) | Builds `site:` filters for Google, Bing, DuckDuckGo and Brave from 69 groups of sources (forums, Reddit, docs, papers, Q&A), trimmed to each engine's operator limit. |
+| **Unpaywall** | [Chrome](https://chromewebstore.google.com/detail/unpaywall/iplffkdpngmdjhlpjmppncnlhomiipha) · [Firefox](https://addons.mozilla.org/en-US/firefox/addon/unpaywall/) | Opens research articles that are available elsewhere for free. |
+| **Vortimo OSINT-tool** | [Chrome](https://chromewebstore.google.com/detail/vortimo-osint-tool/mnakbpdnkedaegeiaoakkjafhoidklnf) | Helps you find more information about names, phone numbers, email addresses and more. |
 
-**Other Browsers**
+<p align="right"><a href="#contents">↑ Contents</a></p>
 
-| Name |      | Description                | 
-| :-------- | :------- | :------------------------- | 
-|[Marshall Extensions](https://github.com/bad-antics/marshall-extensions)||OSINT & Security extensions for Marshall Browser - installable plugins for reconnaissance, security testing, and intelligence gathering.|
+### IP, domain and threat intelligence
 
-**Web Tools** (run in the browser, no extension needed)
+Look up an indicator without leaving the page.
 
-| Name |      | Description                | 
-| :-------- | :------- | :------------------------- | 
-|[1Lookup](https://www.1lookup.io/?ref=dheeraj)|| Free reverse phone and reverse email lookups, plus a number's carrier, line type and HLR status.| 
+| Extension | Get it | What it does |
+| :-- | :-- | :-- |
+| **Censys** | [Chrome](https://chromewebstore.google.com/detail/censys/cjcbocemonlaehhhpeaadmgakfofjlll) | Looks up an IP address's open ports, services, location and WHOIS, and searches highlighted text in Censys. |
+| **CrowdScrape** | [Chrome](https://chromewebstore.google.com/detail/crowdscrape/jjplaeklnlddpkbbdbnogmppffokemej) | Scrapes indicators from websites and from in-browser documents such as PDF reports. |
+| **IP Address and Domain Information** | [Chrome](https://chromewebstore.google.com/detail/ip-address-and-domain-inf/lhgkegeccnckoiliokondpaaalbhafoa) | Shows detailed information about the IP address, domain name and provider of the site you are on. |
+| **Mitaka** | [Chrome](https://chromewebstore.google.com/detail/mitaka/bfjbejmeoibbdpfdbmbacmefcbannnbg) · [Firefox](https://addons.mozilla.org/en-US/firefox/addon/mitaka/) | Searches an IP, domain, URL or hash from the right-click menu. |
+| **Netcraft Extension** | [Firefox](https://addons.mozilla.org/en-US/firefox/addon/netcraft-toolbar/) | Site information, and protection from phishing and malicious JavaScript, as you browse. |
+| **Pulsedive Threat Intelligence** | [Chrome](https://chromewebstore.google.com/detail/pulsedive-threat-intellig/gdbemlfgncdmmljmkkcemfedbbfgghcp) · [Firefox](https://addons.mozilla.org/en-US/firefox/addon/pulsedive/) | Highlight IPs, domains and URLs on any website to enrich them with Pulsedive's free threat intelligence data. |
+| **Scanify Web Guardian** | [Chrome](https://chromewebstore.google.com/detail/scanify-web-guardian-phis/iiailphaegkfbdjfbelkpfeciakdcobf) | Shows link risk scores and phishing warnings beside links while you investigate a page, with a verdict for the destination and a deeper URL scan. A free Scanify account includes 1,000 API credits, once. |
+| **Shodan** | [Chrome](https://chromewebstore.google.com/detail/shodan/jjalcfnidlmpjhdfepjhjbhnhkbgleap) · [Firefox](https://addons.mozilla.org/en-US/firefox/addon/shodan-addon/) | Tells you where a website is hosted (country, city), who owns the IP and which other services and ports are open. |
+| **Sputnik** | [Chrome](https://chromewebstore.google.com/detail/sputnik/manapjdamopgbpimgojkccikaabhmocd) · [Firefox](https://addons.mozilla.org/en-US/firefox/addon/sputnik-osint/) | Sends a selected IP, domain, file hash or URL to free OSINT and threat intelligence lookup sites. |
+| **urlscan.io** | [Chrome](https://chromewebstore.google.com/detail/urlscanio/loehkbkhflmmkempgkdpkkhghdiegicp) · [Firefox](https://addons.mozilla.org/en-US/firefox/addon/urlscan-io/) | The official urlscan.io extension: submit the page or a link for a scan and look up earlier scans (needs an API key). |
+| **VPNDetection: IP address lookup** | [Chrome](https://chromewebstore.google.com/detail/vpndetection-ip-address-l/kfljannoobgfmbcjobeionephndlnhgi) | Select an IP on any page to see if it's a VPN, proxy, Tor exit or hosting address. |
+| **VT4Browsers** | [Chrome](https://chromewebstore.google.com/detail/vt4browsers-+-google-ti/efbjojhplkelaegfbieplglfidafgoka) · [Firefox](https://addons.mozilla.org/en-US/firefox/addon/vt4browsers/) | VirusTotal's official extension: highlights IPs, domains, URLs and hashes on a page and shows their VirusTotal reports. |
+| **Vulners Web Scanner** | [Chrome](https://chromewebstore.google.com/detail/vulners-web-scanner/dgdelbjijbkahooafjfnonijppnffhmd) | A vulnerability scanner based on the vulners.com vulnerability database. |
 
-## Credits -
-- [OSINT Browser Extension](https://github.com/cqcore/OSINT-Browser-Extensions)
-- [Useful chrome browser extension for OSINT](https://medium.com/@ibederov_en/useful-chrome-browser-extensions-7d520d06798d)
+<p align="right"><a href="#contents">↑ Contents</a></p>
 
+### Website technology and structure
 
-## Few Points to remember -
-- Whenever adding a new extension, always check the number of users using that extension, reviews and about the developer. As there are many extensions in the chrome web store which can be harmful and misuses your data.
-- Don’t add any unusable extension
-- Don't add any extension if you don't know what that extension does and how to use it
+What a site is built with, and what its pages hold.
 
+| Extension | Get it | What it does |
+| :-- | :-- | :-- |
+| **BuiltWith Technology Profiler** | [Chrome](https://chromewebstore.google.com/detail/builtwith-technology-prof/dapjbgnjinbpoindlpdmhochffioedbn) | Shows what a website is built with, in one click. |
+| **OpenLink Structured Data Sniffer** | [Chrome](https://chromewebstore.google.com/detail/openlink-structured-data/egdaiaihbdoiibopledjahjaihbmjhdj) | Reveals the structured metadata (Microdata, RDFa, JSON-LD, Turtle and more) embedded in a page. |
+| **Scan WP** | [Chrome](https://chromewebstore.google.com/detail/scan-wp-wordpress-theme-a/jgepgcdhakjacecafilmhdnifekocmcl) | Detects the theme and plugins a WordPress site uses. |
+| **Wappalyzer** | [Chrome](https://chromewebstore.google.com/detail/wappalyzer-technology-pro/gppongmhjkpfnbhagpmjfkannfbllamg) · [Firefox](https://addons.mozilla.org/en-US/firefox/addon/wappalyzer/) | Identifies the CMS, frameworks, analytics and other technologies a website runs on. |
+
+<p align="right"><a href="#contents">↑ Contents</a></p>
+
+### Social media and video
+
+Transcripts, comments, posts and profiles.
+
+| Extension | Get it | What it does |
+| :-- | :-- | :-- |
+| **CleanTranscript** | [Chrome](https://chromewebstore.google.com/detail/cleantranscript-%E2%80%94-1-click/lbjobeohjnfkkhjdolkhngikbecnabeo) · [Firefox](https://addons.mozilla.org/en-US/firefox/addon/cleantranscript/) · [Edge](https://microsoftedge.microsoft.com/addons/detail/nlihobpplapgcddcnalcanlliclgkdfh) | Extracts clean YouTube transcripts (TXT, SRT, VTT, Markdown) in one click. |
+| **Downscript** | [Website](https://panaweb.top/downscript/) · [Chrome](https://chromewebstore.google.com/detail/video-downscript/nfkapnjecclgmnegpkpjinopdpdimneh) | Extracts YouTube transcripts and subtitles (TXT, SRT, VTT, Markdown), and searches and exports YouTube comments and replies (TXT, MD, CSV, JSON), locally in the browser with no API key. |
+| **iFollowTracker** | [Chrome](https://chromewebstore.google.com/detail/ifollowtracker-%E2%80%93-instagra/ijhkhodnjfdogpidfpamkmghhfkfopgh) | For researching public Instagram profiles (recent follows, follower lists and unfollow changes) without an Instagram login. The username you look up is sent to its server. |
+| **iStoryTracker** | [Chrome](https://chromewebstore.google.com/detail/ig-mass-downloader-anonym/jiglcajkfkejkpjflloigcjfmgmkdghk) | Saves available Stories and exports all posts and Reels of a public Instagram profile to ZIP files for offline review. Stories are looked up through its server; a few free downloads, then paid. |
+| **L.O.C** | [Chrome](https://chromewebstore.google.com/detail/loc/eojdckfcadamkapabechhbnkleligand) | A collection of tools for downloading and analysing Facebook content. |
+| **Posthaul** | [Website](https://panaweb.top/posthaul/) · [Chrome](https://chromewebstore.google.com/detail/mggnnibiajeibkjfooofijhggfaippep) | Exports X (Twitter) posts, replies, bookmarks and media to CSV, JSON or Markdown, locally and without the X API. |
+| **Return YouTube Comment Username** | [Chrome](https://chromewebstore.google.com/detail/return-youtube-comment-us/kamibelompadnaekbellinmgbphoidmj) | Shows user names in place of handles in YouTube comments. |
+| **TikNote: Video Downloader and Saver** | [Chrome](https://chromewebstore.google.com/detail/ttnote-video-downloader-a/jilgamolkonoalagcpgjjijaclacillb) | Downloads TikTok videos without the watermark. |
+| **Uniform Timezone Extension** | [Chrome](https://chromewebstore.google.com/detail/uniform-timezone-extensio/fhpdgikedeljapdckiegnjiendkhphlg) | Standardizes the dates and times of social media posts. |
+| **Video Downloader Plus** | [Chrome](https://chromewebstore.google.com/detail/video-downloader-plus/hkdmdpdhfaamhgaojpelccmeehpfljgf) | Downloads videos from websites. |
+| **YouTube Comment Search by Summarizer.tube** | [Chrome](https://chromewebstore.google.com/detail/youtube-comment-search-%E2%80%94/iggebnnaeajeepbkiflohojdlippnicp) | Loads every comment on a video, not just the first page, and searches them by keyword or by author: useful when a single comment is the lead. |
+| **YouTube Transcript & AI Summary** | [Chrome](https://chromewebstore.google.com/detail/youtube-transcript-ai-sum/bbappnicmjmiliipjcmciaffiglmoekd) | Shows a searchable, timestamped transcript beside the YouTube player in any caption language the video has; find names or phrases in long videos, jump to the moment, export TXT, SRT or VTT. On channels with 10,000 or more subscribers, it sends the ID, title, channel and captions of videos you open to its server, linked to your account if you are signed in. |
+| **YouTube Transcript by Summarizer.tube** | [Chrome](https://chromewebstore.google.com/detail/youtube-transcript-%E2%80%94-copy/cemgnplbpjphbpknflpmjhmjhaheiane) | Pulls the full transcript of a YouTube video, including auto-generated captions, and exports it as TXT, SRT, VTT or Markdown for keyword searching and archiving. |
+
+<p align="right"><a href="#contents">↑ Contents</a></p>
+
+### Scraping and export
+
+Turn pages into rows, lists and files.
+
+| Extension | Get it | What it does |
+| :-- | :-- | :-- |
+| **Bulk URL Opener** | [Chrome](https://chromewebstore.google.com/detail/bulk-url-opener-extension/hgenngnjgfkdggambccohomebieocekm) | Opens a pasted list of URLs in tabs or windows, useful for checking many search results or profiles at once. |
+| **Data Scraper** | [Chrome](https://chromewebstore.google.com/detail/data-scraper-easy-web-scr/nndknepjnldbdbepjfgmncbggmopgden) | Extracts data from HTML pages into Microsoft Excel spreadsheets. |
+| **DownThemAll!** | [Firefox](https://addons.mozilla.org/en-US/firefox/addon/downthemall/) | Downloads all the media on a page, such as videos and images. |
+| **Instant Data Scraper** | [Chrome](https://chromewebstore.google.com/detail/instant-data-scraper/ofaokhiedipichpaobibbnahnkdoiiah) | Finds the data on a page automatically and exports it as an Excel or CSV file. |
+| **Link Gopher** | [Chrome](https://chromewebstore.google.com/detail/link-gopher/bpjdkodgnbfalgghnbeggfbfjpcfamkf) · [Firefox](https://addons.mozilla.org/en-US/firefox/addon/link-gopher/) | Extracts all links from a page, sorts them, removes duplicates and lists them for copying. |
+| **List & Table Scraper** | [Chrome](https://chromewebstore.google.com/detail/table-to-excel-csv-list-t/jikilncomjfjaphhffkghehnackohggf) · [Firefox](https://addons.mozilla.org/firefox/addon/list-table-scraper/) | Finds the table or list on a page and exports it to CSV, Excel or JSON; follows Next pages (10 free, up to 500 with Pro). |
+| **Simplescraper** | [Chrome](https://chromewebstore.google.com/detail/simplescraper-%E2%80%94-a-fast-an/lnddbhdmiciimpkbilgpklcglkdegdkg) | Scrapes website data and table data in seconds. |
+| **Table to Excel by TidyKit** | [Chrome](https://chromewebstore.google.com/detail/table-to-excel-by-tidykit/nigijjipcfdonpdhpfjiblofcbilohng) | Copies HTML tables to spreadsheets or exports CSV and XLSX, with merged cells filled in. Table processing stays in the browser. |
+| **Web Scraper** | [Chrome](https://chromewebstore.google.com/detail/web-scraper-free-web-scra/jnhgnonknehpejjnehehllkliplmbmhn) · [Firefox](https://addons.mozilla.org/en-US/firefox/addon/web-scraper/) | A point-and-click scraper that crawls multi-page and dynamic sites and exports the data to CSV or XLSX. |
+
+<p align="right"><a href="#contents">↑ Contents</a></p>
+
+### Privacy and OPSEC
+
+Keep your own device, location and habits out of the investigation.
+
+| Extension | Get it | What it does |
+| :-- | :-- | :-- |
+| **AdNauseam** | [Website](https://adnauseam.io/) · [Firefox](https://addons.mozilla.org/en-US/firefox/addon/adnauseam/) | An ad blocker that also clicks the ads it hides, to blur the profile advertisers keep of you. |
+| **AWAGAM TLD, Domain, and URL Blocker** | [Chrome](https://chromewebstore.google.com/detail/ia-defensa-awagam-tld-dom/efnpgpiffjglnijemnmdkemiliiialbm) | A configurable, blocklist-based extension that stops the browser from opening or loading configured TLDs, domains and URLs. |
+| **Canvas Fingerprint Defender** | [Chrome](https://chromewebstore.google.com/detail/canvas-fingerprint-defend/lanfdkkpgfjfdikkncbnojekcppdebfp) · [Firefox](https://addons.mozilla.org/en-US/firefox/addon/canvas-fingerprint-defender/) | Hides your real canvas fingerprint by reporting a random fake value. |
+| **ClearURLs** | [Firefox](https://addons.mozilla.org/en-US/firefox/addon/clearurls/) | Removes tracking elements from URLs automatically. No longer in the Chrome Web Store. |
+| **Cookie AutoDelete** | [Firefox](https://addons.mozilla.org/en-US/firefox/addon/cookie-autodelete/) | Puts you in control of your cookies: those of a closed tab are deleted automatically. |
+| **Decentraleyes** | [Chrome](https://chromewebstore.google.com/detail/decentraleyes/ldpochfccmkkmhdbclfhpagapcfdljkj) · [Firefox](https://addons.mozilla.org/en-US/firefox/addon/decentraleyes/) | Protects you against tracking through “free”, centralized content delivery. |
+| **Ghostery** | [Chrome](https://chromewebstore.google.com/detail/ghostery-adblocker-for-pr/mlomiejdfkolichcflejclcbmpeaniij) · [Firefox](https://addons.mozilla.org/en-US/firefox/addon/ghostery/) | Blocks ads and stops trackers. |
+| **Location Guard** | [Firefox](https://addons.mozilla.org/en-US/firefox/addon/location-guard/) | Hides your geographic location from websites. No longer in the Chrome Web Store. |
+| **Multi-Account Containers** | [Firefox](https://addons.mozilla.org/en-US/firefox/addon/multi-account-containers/) | Opens tabs that are completely isolated from each other and share no cookies or session data. |
+| **New Tab Traffic Randomizer** | [Chrome](https://chromewebstore.google.com/detail/ia-defensa-new-tab-traffi/albacpkkpmjpmhlgmkfmnedcbjflibpd) | Opens new tabs with random, configurable web pages, for more traffic privacy. |
+| **NoScript** | [Chrome](https://chromewebstore.google.com/detail/noscript/doojmbjmlfjjnbmnoijecmcbfeoakpjm/%7D) · [Firefox](https://addons.mozilla.org/en-US/firefox/addon/noscript/) | Lets JavaScript and other executable content run only on the sites you trust. |
+| **Privacy Badger** | [Firefox](https://addons.mozilla.org/en-US/firefox/addon/privacy-badger17/) | Blocks invisible trackers automatically. |
+| **Searcher** | [Chrome](https://chromewebstore.google.com/detail/ia-defensa-searcher/lbeplcjbfdepkohcmmionehhodkipkhd) | Triggers realistic searches on websites, to obscure your search behaviour. |
+| **Spoof Me** | [Chrome](https://chromewebstore.google.com/detail/spoof-me/onbjkmhileedchimkcmieeiomipdljki) · [Firefox](https://addons.mozilla.org/en-US/firefox/addon/spoof-me/) | Switches between full browser identities (user agent, language, timezone, screen, hardware), so your real device and locale are not exposed, and shows which sites are fingerprinting you. |
+| **uBlock Origin** | [Firefox](https://addons.mozilla.org/en-US/firefox/addon/ublock-origin/) · [Chrome (Lite)](https://chromewebstore.google.com/detail/ublock-origin-lite/ddkjiahejlhfcafbddmgiahcphecmpfh) | Blocks ads, trackers and malware sites. The full version is no longer in the Chrome Web Store; uBlock Origin Lite is its version for Chrome. |
+| **User-Agent Switcher and Manager** | [Chrome](https://chromewebstore.google.com/detail/user-agent-switcher-and-m/bhchdcejhohfmigjafbampogmaanbfkg) · [Firefox](https://addons.mozilla.org/en-US/firefox/addon/user-agent-string-switcher/) | Changes the User-Agent your browser sends, so a site sees a different device, such as a phone or a tablet. |
+
+<p align="right"><a href="#contents">↑ Contents</a></p>
+
+### Browser utilities
+
+Small helpers for a working browser.
+
+| Extension | Get it | What it does |
+| :-- | :-- | :-- |
+| **Extension Manager** | [Chrome](https://chromewebstore.google.com/detail/extension-manager/gjldcdngmdknpinoemndlidpcabkggco) | Manages your Chrome extensions. |
+| **Extensity** | [Chrome](https://chromewebstore.google.com/detail/extensity/jjmflmamggggndanpgfnpelongoepncg) | Turns Chrome extensions on and off quickly, so only the ones you need are running. |
+| **MEGA** | [Chrome](https://chromewebstore.google.com/detail/mega/bigefpfhnfcobdlfbedofhhaibnlghod) | File hosting and a fairly secure messenger in one. |
+
+<p align="right"><a href="#contents">↑ Contents</a></p>
+
+### Other browsers
+
+| Extension | Get it | What it does |
+| :-- | :-- | :-- |
+| **Marshall Extensions** | [GitHub](https://github.com/bad-antics/marshall-extensions) | OSINT and security plugins for the Marshall Browser: reconnaissance, security testing and intelligence gathering. |
+
+### Web tools
+
+These run in the browser and need no extension.
+
+| Tool | Open it | What it does |
+| :-- | :-- | :-- |
+| **1Lookup** | [Website](https://www.1lookup.io/?ref=dheeraj) | Free reverse phone and reverse email lookups, plus a number's carrier, line type and HLR status. |
+| **OSINTtools.io browser tools** | [Website](https://osinttools.io/browser-tools/) | Ours: a search query builder, phone number reader, reverse image launcher, photo metadata reader, ID-to-date and username link sheet. The lead never leaves your browser. |
+
+### No longer in the Chrome Web Store
+
+<details>
+<summary>20 extensions this list used to name, gone from the store when we checked on 1 January 2027</summary>
+
+<br>
+
+- Blockchain.info
+- Breadcrumbs Blockchain Investigate
+- Chaff
+- Fake Profile Detector (Deepfake, GAN)
+- FOCA Files Finder
+- FOFA Pro View
+- Go Back in Time
+- Gotanda
+- HTTPS Everywhere
+- Image Downloader - Save photos and pictures
+- Linkclump
+- Magnifying Glass
+- Map Switcher
+- OSIRIS
+- Page Monitor
+- Save to Pocket
+- ThreatPinch Lookup
+- TT Downloader
+- Vytal
+- ZoomEye Tools
+
+If one of them is back, or has a maintained successor, please [open a pull request](#add-an-extension).
+
+</details>
+
+## Before you install one
+
+- **Read the permissions.** An extension that can “read and change all your data on all websites” can see everything you do in the browser.
+- **Look at who makes it**, how many people use it and what the reviews say. An extension can be sold and change with its next update.
+- **Keep investigations in their own browser profile**, with only the extensions that job needs.
+- **Install only what you understand.** If you don't know what an extension does or how to use it, leave it out.
+
+## How to install a browser extension
+
+In Chrome, and in Edge, Brave, Opera and Vivaldi:
+
+1. Follow the extension's **Chrome** link in the catalogue, or search the [Chrome Web Store](https://chromewebstore.google.com/category/extensions).
+2. Press **Add to Chrome**, then **Add extension** in the dialog that asks.
+3. Open the extensions menu (the puzzle piece beside the address bar) to check it is there, and pin it if you use it often.
+
+In Firefox, follow the **Firefox** link and press **Add to Firefox**. Video tutorial: <https://www.youtube.com/watch?v=ekXS3y_s8k8>
+
+## Add an extension
+
+Contributions are welcome. Open a pull request that adds one row to the group it belongs to, in alphabetical order:
+
+```markdown
+| **Name** | [Chrome](store link) · [Firefox](store link) | One or two plain sentences: what it does for an investigator. |
+```
+
+- **Useful for OSINT** is the bar. A new extension with few users is welcome.
+- **Link to the store page**, so readers can see the permissions and reviews.
+- **Say if it is yours.** Most additions come from the people who make them, and that is fine.
+- **Say what leaves the browser.** If the extension sends what the user looks up, or the pages they open, to a server, the entry says so. So does an entry for a paid extension.
+- We open the store page of every addition, and we read the package of most, before merging.
+
+Found a dead link or a wrong description? Open an issue or a pull request.
 
 ## FAQ
 
-#### Que. Is using these extensions safe?
+#### Is it safe to use these extensions?
 
-99.99% safe, We have performed a security check on all extensions but there may be a chance we may have missed something. 
+No list can promise that. We open every extension's store page before adding it and, since December 2026, we read what most new additions send out of the browser and say so in the entry. But an extension changes with every update, and we do not re-audit them. Read [Before you install one](#before-you-install-one), and use them at your own risk.
 
-**Try these at your own risk.**
+#### Are there more extensions for OSINT than these?
 
-#### Que. Do there exists some more extensions that can be used for OSINT
+Certainly. If you know one that belongs here, [add it](#add-an-extension). The [OSINTtools.io directory](https://osinttools.io/tools/browser-extensions/) lists browser extensions too, with store links and reviews.
 
-Certainly yes, there exists, if you come across any amazing extension that can be used for OSINT, let us know so we can add that in this list.
+#### What if an extension in the list has stopped working?
 
-#### Que. What if any extension mentioned in the above list stopped working?
+Open an issue, or write to us at hi@osinttools.io.
 
-You can inform us on any of our social media handles if there exist any issues with this project, we will surely provide you a solution.
+#### Can I use these on Android?
 
-#### Que. Can we use these extensions in Android?
+Some Android browsers can install extensions, such as Firefox for Android and Kiwi Browser, and the steps are almost the same. Not every extension works there.
 
-Yes, there are many Android browsers that provide a feature to use browser extensions in Android like kiwi and Yandex browser.
-The process of installation is almost the same.
+## More from OSINTverse
 
-## Contributions
+This list is kept by the people behind OSINTtools.io. These are our own projects; none of them changes what is in the catalogue above or its order.
 
-**Contributions are always welcome!**
+### OSINTtools.io
 
-You can contact us any time on any of our social media platforms for any kind of suggestions and Contributions.
+| | |
+| :-- | :-- |
+| **[OSINT tools directory](https://osinttools.io)** | Real tools with real facts. Paste a lead and see the tools that take it. |
+| **[OSINTtools companion](https://osinttools.io/extension/)** | The directory in your browser: right-click a lead on any page and see the tools that take it. |
+| **[OSINT browser extensions](https://osinttools.io/tools/browser-extensions/)** | Browser extensions in the directory, with store links and reviews. |
+| **[OSINT Framework map](https://osinttools.io/framework/)** | The directory as a tree: from the lead you have, to a category, to the tools. |
+| **[Browser tools](https://osinttools.io/browser-tools/)** | Tools that run in your browser and never send the lead anywhere. |
+| **[OSINT bookmarks](https://osinttools.io/osint-bookmarks/)** | A starter page of links for each kind of lead, to copy and make your own. |
+| **[OSINT by country](https://osinttools.io/countries/)** | Company registers, courts, property records and open datasets, country by country. |
+| **[Learning resources](https://osinttools.io/resources/)** | Courses, books, guides, practice sites, newsletters, podcasts and channels. |
+| **[MCP server](https://osinttools.io/mcp-server/)** | Lets Claude, ChatGPT, Cursor and other AI agents search the directory. Public and read-only. |
+| **[OSINT tools on GitHub](https://github.com/osinttoolsio/osint-tools)** | The directory's tools as a GitHub list. |
+| **[OSINT Updates](https://osintupdates.com)** | Our free weekly OSINT newsletter. |
 
-Official Mail - hi@osinttools.io
+### OSINTverse
 
-Blog - [https://osintblogs.com](https://osintblogs.com) — free OSINT guides and investigation tutorials
+| | |
+| :-- | :-- |
+| **[SearchIn](https://osintverse.com/searchin)** | One email, username, phone or domain, searched across OSINT data providers. |
+| **[GraphIn](https://osintverse.com/graphin)** | Link analysis in the browser, shared by a team. |
+| **[Spiderfootplus](https://spiderfootplus.com)** | An open-source OSINT and attack-surface scanner written in Rust. |
+| **[otinstaller](https://otinstaller.com)** | One CLI to install and run open-source OSINT tools on Windows, macOS and Linux. |
+| **[OSINTverse MCP](https://osintverse.com/agents)** | Lets Claude, ChatGPT or Cursor run paid OSINT lookups, with the price quoted first. |
+| **[Free OSINT tools](https://osintverse.com/free/tools)** | Sherlock, Maigret, Holehe and others in the browser, with no account. |
+| **[EmailGuesser](https://osintverse.com/emailguesser)** | Ranks the email addresses a person most likely uses. Free and open source. |
+| **[Monitoring](https://osintverse.com/monitoring)** | Watches an email, username or domain for newly leaked passwords. Paid. |
+| **[OSINTblogs](https://osintblogs.com)** | An open, moderated OSINT blog: investigations, techniques and tool reviews by practitioners. |
+| **[OSINT Collective](https://osintverse.com/collective)** | A free monthly room where people who do OSINT teach what they know. |
+| **[The Hub](https://hub.osintverse.com)** | The OSINTverse newsletter and field notes. |
+| **[OSINT Certificates](https://osintverse.com/certificates)** | Signed certificates for courses, CTFs and events that anyone can verify. |
+| **[OSINT Team](https://osintteam.com)** | Learn OSINT from experts. |
 
-GitHub - [https://github.com/osinttoolsio](https://github.com/osinttoolsio)
+## Authors and credits
 
-X - [https://x.com/osintversehq](https://x.com/osintversehq)
+**Authors**
 
-Reddit - [https://www.reddit.com/r/OSINTVerse/](https://www.reddit.com/r/OSINTVerse/)
+- [OSINTTools](https://osinttools.io) by [OSINTverse](https://osintverse.com)
+- [@dheerajydv19](https://www.twitter.com/dheerajydv19)
+- [@swayamsopnic](https://twitter.com/Swayamsopnic16)
 
+**Contributors**
 
-Developed with ❤️ in India 🇮🇳 
+- [@0xhawk17](https://twitter.com/0xhawk17)
+- [@deFr0ggy](https://twitter.com/deFr0ggy)
+- Everyone who has [opened a pull request](https://github.com/osinttoolsio/Awesome-Browser-Extensions-for-OSINT/pulls?q=is%3Apr+is%3Amerged)
+
+**Credits**
+
+- [OSINT Browser Extension](https://github.com/cqcore/OSINT-Browser-Extensions)
+- [Useful chrome browser extension for OSINT](https://medium.com/@ibederov_en/useful-chrome-browser-extensions-7d520d06798d)
+
+**Contact**
+
+- Mail: hi@osinttools.io
+- Blog: [osintblogs.com](https://osintblogs.com), free OSINT guides and investigation tutorials
+- GitHub: [github.com/osinttoolsio](https://github.com/osinttoolsio)
+- X: [x.com/osintversehq](https://x.com/osintversehq)
+- Reddit: [r/OSINTVerse](https://www.reddit.com/r/OSINTVerse/)
+
+<p align="center">Developed with ❤️ in India 🇮🇳</p>
