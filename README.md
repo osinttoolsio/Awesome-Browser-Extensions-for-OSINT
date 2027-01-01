@@ -206,6 +206,8 @@ https://www.youtube.com/watch?v=ekXS3y_s8k8
 | Name |      | Description                | 
 | :-------- | :------- | :------------------------- | 
 |[1Lookup](https://www.1lookup.io/?ref=dheeraj)|| Free reverse phone and reverse email lookups, plus a number's carrier, line type and HLR status.| 
+|[YouTube Transcript by Summarizer.tube](https://chromewebstore.google.com/detail/cemgnplbpjphbpknflpmjhmjhaheiane)|| Pulls the full transcript of a YouTube video, including auto-generated captions, and exports it as TXT, SRT, VTT or Markdown for keyword searching and archiving.| 
+|[YouTube Comment Search by Summarizer.tube](https://chromewebstore.google.com/detail/iggebnnaeajeepbkiflohojdlippnicp)|| Loads every comment on a video (not just the first page) and searches them by keyword or by author — useful when a single comment is the lead.| 
 
 ## Credits -
 - [OSINT Browser Extension](https://github.com/cqcore/OSINT-Browser-Extensions)
