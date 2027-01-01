@@ -183,6 +183,7 @@ https://www.youtube.com/watch?v=ekXS3y_s8k8
 |[Zotero Connector](https://chromewebstore.google.com/detail/zotero-connector/ekhagklcjbdpajgpjgmbionohlpdbjgc)|| Saves articles, pages and PDFs with their source details into a Zotero library for research notes and citations.|
 |[YouTube Transcript by Summarizer.tube](https://chromewebstore.google.com/detail/cemgnplbpjphbpknflpmjhmjhaheiane)|| Pulls the full transcript of a YouTube video, including auto-generated captions, and exports it as TXT, SRT, VTT or Markdown for keyword searching and archiving.| 
 |[YouTube Comment Search by Summarizer.tube](https://chromewebstore.google.com/detail/iggebnnaeajeepbkiflohojdlippnicp)|| Loads every comment on a video (not just the first page) and searches them by keyword or by author — useful when a single comment is the lead.| 
+|[iFollowTracker](https://chromewebstore.google.com/detail/ifollowtracker-for-instag/ijhkhodnjfdogpidfpamkmghhfkfopgh)||Helpful for researching public Instagram profiles (recent follows, follower lists, and unfollow changes) without an Instagram login.|
 
 **Firefox Extensions**
 
