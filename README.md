@@ -185,6 +185,7 @@ https://www.youtube.com/watch?v=ekXS3y_s8k8
 |[YouTube Transcript by Summarizer.tube](https://chromewebstore.google.com/detail/cemgnplbpjphbpknflpmjhmjhaheiane)|| Pulls the full transcript of a YouTube video, including auto-generated captions, and exports it as TXT, SRT, VTT or Markdown for keyword searching and archiving.| 
 |[YouTube Comment Search by Summarizer.tube](https://chromewebstore.google.com/detail/iggebnnaeajeepbkiflohojdlippnicp)|| Loads every comment on a video (not just the first page) and searches them by keyword or by author — useful when a single comment is the lead.| 
 |[iFollowTracker](https://chromewebstore.google.com/detail/ifollowtracker-for-instag/ijhkhodnjfdogpidfpamkmghhfkfopgh)||Helpful for researching public Instagram profiles (recent follows, follower lists, and unfollow changes) without an Instagram login.|
+|[List & Table Scraper](https://chromewebstore.google.com/detail/list-table-web-scraper-ex/jikilncomjfjaphhffkghehnackohggf)|| Finds the table or list on a page and exports it to CSV, Excel or JSON; follows Next pages (3 free, up to 500 with Pro).|
 
 **Firefox Extensions**
 
@@ -213,6 +214,7 @@ https://www.youtube.com/watch?v=ekXS3y_s8k8
 |[urlscan.io](https://addons.mozilla.org/en-US/firefox/addon/urlscan-io/)|| Submits pages to urlscan.io and looks up earlier scans.|
 |[Link Gopher](https://addons.mozilla.org/en-US/firefox/addon/link-gopher/)|| Extracts all links from a page, removes duplicates and lists them for copying.|
 |[Web Scraper](https://addons.mozilla.org/en-US/firefox/addon/web-scraper/)|| Point-and-click scraper that exports site data to CSV or XLSX.|
+|[List & Table Scraper](https://addons.mozilla.org/firefox/addon/list-table-scraper/)|| Finds the table or list on a page and exports it to CSV, Excel or JSON; follows Next pages (3 free, up to 500 with Pro).|
 
 **Web Tools** (run in the browser, no extension needed)
 
