@@ -123,6 +123,9 @@ https://www.youtube.com/watch?v=ekXS3y_s8k8
 |[Spoof Me](https://chromewebstore.google.com/detail/spoof-me/onbjkmhileedchimkcmieeiomipdljki)|| Switches between full browser identities (user agent, language, timezone, screen, hardware) so the researcher's real device and locale are not exposed, and shows which sites are fingerprinting you.|
 |[ClearURLs](https://chrome.google.com/webstore/detail/clearurls/lckanjgmijmafbedllaakclkaicjfmnk?hl=en)|| Application for stripping tracking tags from URLs.| 
 |[uBlock Origin](https://chrome.google.com/webstore/detail/ublock-origin/cjpalhdlnbpafiamejdnhcphjbkeiagm)|| Best app for blocking ads and trackers on the internet today.|
+|[Downscript](https://panaweb.top/downscript/)|| Extracts YouTube transcripts/subtitles (TXT, SRT, VTT, Markdown) and searches/exports YouTube comments & replies (TXT, MD, CSV, JSON) locally in the browser with no API key.|
+|[Screenshot a Tab](https://panaweb.top/screenshot-a-tab/)|| Captures full-page screenshots of nested scrolling panels (Slack, Gmail, Notion, ChatGPT) as PNG, JPG, or linked PDFs with local auto-blur for redaction.|
+|[Posthaul](https://panaweb.top/posthaul/)|| Exports X (Twitter) posts, replies, bookmarks, and media locally to CSV, JSON, or Markdown without paying for the X API.|
 |[AdNauseam](https://adnauseam.io/)|| An ad blocker.| 
 |[Extensity](https://chrome.google.com/webstore/detail/extensity/jjmflmamggggndanpgfnpelongoepncg)|| Quickly enable/disable Google Chrome extensions.| 
 |[Extension Manager](https://chrome.google.com/webstore/detail/extension-manager/gjldcdngmdknpinoemndlidpcabkggco)|| Google Chrome extensions manager.| 
