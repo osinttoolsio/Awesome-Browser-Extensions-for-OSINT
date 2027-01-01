@@ -154,7 +154,7 @@ https://www.youtube.com/watch?v=ekXS3y_s8k8
 |[Decentraleyes](https://chrome.google.com/webstore/detail/decentraleyes/ldpochfccmkkmhdbclfhpagapcfdljkj)|| Protects you against tracking through "free", centralized, content delivery.| 
 |[Netcraft Extension](https://addons.mozilla.org/en-US/firefox/addon/netcraft-toolbar/)|| Provides comprehensive site information and protection from phishing and malicious JavaScript when browsing the web|
 |[Image Downloader - Save photos and pictures](https://chrome.google.com/webstore/detail/image-downloader-save-pho/lbohagbplppjcpllnhdichjldhfgkicb)|| Find, choose and download images you need from any web pages or select all to bulk image download.| 
-|[iStoryTracker](https://chromewebstore.google.com/detail/istorytracker/jiglcajkfkejkpjflloigcjfmgmkdghk)||Saves available Stories and exports all posts and Reels from a public Instagram profile to ZIP files for offline review.|
+|[iStoryTracker](https://chromewebstore.google.com/detail/istorytracker/jiglcajkfkejkpjflloigcjfmgmkdghk)||Saves available Stories and exports all posts and Reels from a public Instagram profile to ZIP files for offline review. Stories are looked up through its server; a few free downloads, then paid.|
 |[L.O.C](https://chrome.google.com/webstore/detail/loc/eojdckfcadamkapabechhbnkleligand)|| collection of tools to help Facebook users with a downloading content and analysis.|
 |[Return YouTube Comment Username](https://chrome.google.com/webstore/detail/return-youtube-comment-us/kamibelompadnaekbellinmgbphoidmj)|| Replaces the "handle" in the YouTube comments section to user name| 
 |[TikNote: Video Downloader and Saver](https://chrome.google.com/webstore/detail/tiknote-video-downloader/jilgamolkonoalagcpgjjijaclacillb)|| Download TikTok™ videos without watermark.| 
@@ -175,7 +175,6 @@ https://www.youtube.com/watch?v=ekXS3y_s8k8
 |[ArchiveWeb.page](https://chromewebstore.google.com/detail/webrecorder-archivewebpag/fpeoodllldobpkbkabpblcfaogecpndd)|| Records the pages you browse into high-fidelity web archives and exports them as WARC or WACZ files. By Webrecorder.|
 |[Forensic OSINT](https://chromewebstore.google.com/detail/forensic-osint-full-page/jojaomahhndmeienhjihojidkddkahcn)|| Captures web pages, social media posts and videos as hashed evidence, with PDF reports and case notes.|
 |[Archive Page](https://chromewebstore.google.com/detail/archive-page/gcaimhkfmliahedmeklebabdgagipbia)|| Sends the current page or a link to archive.today to save it or look up existing snapshots.|
-|[CleanTranscript](https://chromewebstore.google.com/detail/lbjobeohjnfkkhjdolkhngikbecnabeo)|| Zero-host-permission extension to extract clean YouTube transcripts (TXT, SRT, VTT, Markdown) in one click ([Firefox](https://addons.mozilla.org/en-US/firefox/addon/cleantranscript/), [Edge](https://microsoftedge.microsoft.com/addons/detail/nlihobpplapgcddcnalcanlliclgkdfh), [Web](https://cleantranscript.com/)).|
 |[RevEye Reverse Image Search](https://chromewebstore.google.com/detail/reveye-reverse-image-sear/keaaclcjhehbbapnphnmpiklalfhelgf)|| Right-click any image to search it on Google Lens, Bing, Yandex, TinEye or a custom engine.|
 |[Web Scraper](https://chromewebstore.google.com/detail/web-scraper-free-web-scra/jnhgnonknehpejjnehehllkliplmbmhn)|| Point-and-click scraper that crawls multi-page and dynamic sites and exports the data to CSV or XLSX.|
 |[Bulk URL Opener](https://chromewebstore.google.com/detail/bulk-url-opener-extension/hgenngnjgfkdggambccohomebieocekm)|| Opens a pasted list of URLs in tabs or windows, useful for checking many search results or profiles at once.|
@@ -188,8 +187,13 @@ https://www.youtube.com/watch?v=ekXS3y_s8k8
 |[Zotero Connector](https://chromewebstore.google.com/detail/zotero-connector/ekhagklcjbdpajgpjgmbionohlpdbjgc)|| Saves articles, pages and PDFs with their source details into a Zotero library for research notes and citations.|
 |[YouTube Transcript by Summarizer.tube](https://chromewebstore.google.com/detail/cemgnplbpjphbpknflpmjhmjhaheiane)|| Pulls the full transcript of a YouTube video, including auto-generated captions, and exports it as TXT, SRT, VTT or Markdown for keyword searching and archiving.| 
 |[YouTube Comment Search by Summarizer.tube](https://chromewebstore.google.com/detail/iggebnnaeajeepbkiflohojdlippnicp)|| Loads every comment on a video (not just the first page) and searches them by keyword or by author — useful when a single comment is the lead.| 
-|[iFollowTracker](https://chromewebstore.google.com/detail/ifollowtracker-for-instag/ijhkhodnjfdogpidfpamkmghhfkfopgh)||Helpful for researching public Instagram profiles (recent follows, follower lists, and unfollow changes) without an Instagram login.|
-|[List & Table Scraper](https://chromewebstore.google.com/detail/list-table-web-scraper-ex/jikilncomjfjaphhffkghehnackohggf)|| Finds the table or list on a page and exports it to CSV, Excel or JSON; follows Next pages (3 free, up to 500 with Pro).|
+|[AWAGAM TLD, Domain, and URL Blocker](https://chromewebstore.google.com/detail/ia-defensa-awagam-tld-dom/efnpgpiffjglnijemnmdkemiliiialbm)|| Blocklist-based and configurable extension to prevent navigating to and loading from configured TLDs, domains, and URLs.|
+|[New Tab Traffic Randomizer](https://chromewebstore.google.com/detail/ia-defensa-new-tab-traffi/albacpkkpmjpmhlgmkfmnedcbjflibpd)|| Opens new tabs with random (and configurable) web pages, for improved traffic privacy.|
+|[Searcher](https://chromewebstore.google.com/detail/ia-defensa-searcher/lbeplcjbfdepkohcmmionehhodkipkhd)|| Triggers realistic searches on websites, to obscure search behavior.|
+|[iFollowTracker](https://chromewebstore.google.com/detail/ifollowtracker-for-instag/ijhkhodnjfdogpidfpamkmghhfkfopgh)||Helpful for researching public Instagram profiles (recent follows, follower lists, and unfollow changes) without an Instagram login. The username you look up is sent to its server.|
+|[List & Table Scraper](https://chromewebstore.google.com/detail/list-table-web-scraper-ex/jikilncomjfjaphhffkghehnackohggf)|| Finds the table or list on a page and exports it to CSV, Excel or JSON; follows Next pages (10 free, up to 500 with Pro).|
+|[CleanTranscript](https://chromewebstore.google.com/detail/lbjobeohjnfkkhjdolkhngikbecnabeo)|| Extracts clean YouTube transcripts (TXT, SRT, VTT, Markdown) in one click ([Firefox](https://addons.mozilla.org/en-US/firefox/addon/cleantranscript/), [Edge](https://microsoftedge.microsoft.com/addons/detail/nlihobpplapgcddcnalcanlliclgkdfh), [Web](https://cleantranscript.com/)).|
+|[SERP AI](https://chromewebstore.google.com/detail/serp-ai/mcfkledjkojknnjnbfchciinbplkjdhb)|| Analyzes and compares the pages in Google results with AI, and tracks keyword rankings. The keywords and URLs you analyze are sent to its server.|
 
 **Firefox Extensions**
 
@@ -219,6 +223,12 @@ https://www.youtube.com/watch?v=ekXS3y_s8k8
 |[Link Gopher](https://addons.mozilla.org/en-US/firefox/addon/link-gopher/)|| Extracts all links from a page, removes duplicates and lists them for copying.|
 |[Web Scraper](https://addons.mozilla.org/en-US/firefox/addon/web-scraper/)|| Point-and-click scraper that exports site data to CSV or XLSX.|
 |[List & Table Scraper](https://addons.mozilla.org/firefox/addon/list-table-scraper/)|| Finds the table or list on a page and exports it to CSV, Excel or JSON; follows Next pages (3 free, up to 500 with Pro).|
+
+**Other Browsers**
+
+| Name |      | Description                | 
+| :-------- | :------- | :------------------------- | 
+|[Marshall Extensions](https://github.com/bad-antics/marshall-extensions)||OSINT & Security extensions for Marshall Browser - installable plugins for reconnaissance, security testing, and intelligence gathering.|
 
 **Web Tools** (run in the browser, no extension needed)
 
