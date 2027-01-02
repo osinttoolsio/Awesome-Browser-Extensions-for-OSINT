@@ -581,7 +581,6 @@ This list is kept by the people behind OSINTtools.io. These are our own projects
 | **[Spiderfootplus](https://spiderfootplus.com)** | An open-source OSINT and attack-surface scanner written in Rust. |
 | **[otinstaller](https://otinstaller.com)** | One CLI to install and run open-source OSINT tools on Windows, macOS and Linux. |
 | **[OSINTverse MCP](https://osintverse.com/agents)** | Lets Claude, ChatGPT or Cursor run paid OSINT lookups, with the price quoted first. |
-| **[Free OSINT tools](https://osintverse.com/free/tools)** | Sherlock, Maigret, Holehe and others in the browser, with no account. |
 | **[EmailGuesser](https://osintverse.com/emailguesser)** | Ranks the email addresses a person most likely uses. Free and open source. |
 | **[Monitoring](https://osintverse.com/monitoring)** | Watches an email, username or domain for newly leaked passwords. Paid. |
 | **[OSINTblogs](https://osintblogs.com)** | An open, moderated OSINT blog: investigations, techniques and tool reviews by practitioners. |
